@@ -1,3 +1,5 @@
+[Guide installation - Groupe 10](GUIDE_INSTALLATION.md)
+
 # Annonymous Voting System built with zk-SNARKS
 
 ![alt text](img/dia.png)
