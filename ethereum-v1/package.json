@@ -1,0 +1,22 @@
+{
+  "name": "groupe10-pret-ethereum-v1",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Prêt de matériel sans ZKP sur le réseau Ethereum local de Hardhat.",
+  "type": "module",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test nodejs --network localV1",
+    "demo": "hardhat run scripts/demo.js --network localV1"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "4.2.3",
+    "@nomicfoundation/hardhat-node-test-runner": "3.1.3",
+    "ethers": "6.18.0",
+    "hardhat": "3.25.0",
+    "solc": "0.8.39"
+  },
+  "overrides": {
+    "tmp": "0.2.7"
+  }
+}
