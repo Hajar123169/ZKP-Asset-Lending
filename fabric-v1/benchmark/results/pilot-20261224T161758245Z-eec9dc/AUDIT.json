@@ -1,0 +1,22 @@
+{
+  "checkedAt": "2026-12-24T16:24:46.956Z",
+  "passed": true,
+  "measuredRuns": 5,
+  "allRawWarmupAndMeasuredCompletions": 3660,
+  "uniqueAssets": 3660,
+  "uniqueRequestIds": 3660,
+  "authenticatedIdentities": [
+    "hajar",
+    "imane"
+  ],
+  "checks": [
+    "Baseline tracked files byte-identical to initial worktree",
+    "Original A001 state unchanged",
+    "Deployed channel configuration block and batch settings unchanged",
+    "Raw measurements recompute exactly to published summaries",
+    "Successful transaction IDs have independent ledger code 0",
+    "Six components have adequate CPU/RAM coverage and no sample errors",
+    "No private key or certificate content in public benchmark sources/results"
+  ],
+  "formalExecution": "not performed; pending Hajar confirmation"
+}

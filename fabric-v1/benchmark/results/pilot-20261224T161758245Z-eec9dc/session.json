@@ -1,0 +1,230 @@
+{
+  "sessionId": "pilot-20261224T161758245Z-eec9dc",
+  "mode": "pilot",
+  "protocol": {
+    "schemaVersion": 1,
+    "operation": "borrowAsset",
+    "proofSystem": "none",
+    "requestedTps": [
+      1,
+      5,
+      10,
+      25,
+      50
+    ],
+    "workers": 2,
+    "pilot": {
+      "durationSeconds": 30,
+      "repetitions": 1,
+      "warmupSeconds": 10,
+      "cooldownSeconds": 3
+    },
+    "formal": {
+      "durationSeconds": 60,
+      "repetitions": 3,
+      "warmupSeconds": 10,
+      "cooldownSeconds": 5,
+      "sharedProtocolStatus": "awaiting Ethereum comparison confirmation"
+    },
+    "assetSafetyFactor": 1.15,
+    "preparationConcurrency": 20,
+    "resourceSampleMilliseconds": 1000,
+    "latencyDefinition": "Transaction submission start through confirmed VALID Fabric commit; no proof time.",
+    "notes": [
+      "Pilot protocol is exploratory, not the formal 60-second x 3 protocol.",
+      "BatchTimeout=1s and all deployed baseline settings must remain unchanged.",
+      "Unique assets and uint256 request IDs are partitioned by session, round and worker; setup and warmup are excluded from measured traffic.",
+      "Formal execution requires a separate approved shared protocol file; merely waiting does not imply approval."
+    ]
+  },
+  "approval": null,
+  "environment": {
+    "recordedAt": "2026-12-24T16:17:59.322Z",
+    "branch": "feature/pret-fabric-v1",
+    "head": "aaa1a385fca51ec8ba130c0c8fb34a07407afffe",
+    "initialStatus": " M fabric-v1/reports/demo.json\n M fabric-v1/reports/functional-tests.json\n?? fabric-v1/benchmark/\n",
+    "node": "v22.22.1",
+    "npm": "11.5.1",
+    "platform": "linux",
+    "release": "6.18.58.1-microsoft-standard-WSL2",
+    "architecture": "x64",
+    "logicalCpus": 8,
+    "cpuModels": [
+      "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz"
+    ],
+    "availableParallelism": 8,
+    "totalMemoryBytes": 8195309568,
+    "freeMemoryBytes": 7170977792,
+    "osRelease": "PRETTY_NAME=\"Ubuntu 26.04.1 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"26.04\"\nVERSION=\"26.04.1 LTS (Resolute Raccoon)\"\nVERSION_CODENAME=resolute\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=resolute\nLOGO=ubuntu-logo\n",
+    "docker": "{\"Client\":{\"Version\":\"29.1.3\",\"ApiVersion\":\"1.52\",\"DefaultAPIVersion\":\"1.52\",\"GitCommit\":\"29.1.3-0ubuntu4.1\",\"GoVersion\":\"go1.24.13\",\"Os\":\"linux\",\"Arch\":\"amd64\",\"BuildTime\":\"Wed Apr 29 16:40:20 2026\",\"Context\":\"default\"},\"Server\":{\"Platform\":{\"Name\":\"\"},\"Version\":\"29.1.3\",\"ApiVersion\":\"1.52\",\"MinAPIVersion\":\"1.44\",\"Os\":\"linux\",\"Arch\":\"amd64\",\"Components\":[{\"Name\":\"Engine\",\"Version\":\"29.1.3\",\"Details\":{\"ApiVersion\":\"1.52\",\"Arch\":\"amd64\",\"BuildTime\":\"Wed Apr 29 16:40:20 2026\",\"Experimental\":\"false\",\"GitCommit\":\"29.1.3-0ubuntu4.1\",\"GoVersion\":\"go1.24.13\",\"KernelVersion\":\"6.18.58.1-microsoft-standard-WSL2\",\"MinAPIVersion\":\"1.44\",\"Os\":\"linux\"}},{\"Name\":\"containerd\",\"Version\":\"2.2.2\",\"Details\":{\"GitCommit\":\"\"}},{\"Name\":\"runc\",\"Version\":\"1.4.0-0ubuntu1\",\"Details\":{\"GitCommit\":\"\"}},{\"Name\":\"docker-init\",\"Version\":\"0.19.0\",\"Details\":{\"GitCommit\":\"\"}}],\"GitCommit\":\"29.1.3-0ubuntu4.1\",\"GoVersion\":\"go1.24.13\",\"KernelVersion\":\"6.18.58.1-microsoft-standard-WSL2\",\"BuildTime\":\"2026-04-29T16:40:20.000000000+00:00\"}}\n",
+    "compose": "Docker Compose version 2.40.3+ds1-0ubuntu1",
+    "packages": {
+      "@hyperledger/caliper-cli": "0.7.1",
+      "@hyperledger/caliper-core": "0.7.1",
+      "@hyperledger/caliper-fabric": "0.7.1",
+      "@hyperledger/fabric-gateway": "1.10.0",
+      "@grpc/grpc-js": "1.14.3",
+      "vega": "6.2.0"
+    },
+    "baselineHashes": {
+      "network/configtx.yaml": "da968d3162905790d4ce55ca38944f0d8117939f9a913c0e691d0025bcb46ab8",
+      "network/compose.yaml": "cfd45fb476f65687199572fc6c82998f41a2ba17c1d3868423ce44b703bdaea8",
+      "chaincode/lib/asset-lending.js": "34bedda15abb69333c8b0cec5837c57f4fa2e55ccda448ee9aab548c60da9f9c",
+      "versions.env": "0e78a5db366e7d462a4aaa9d42d99c2bec67cf4fb1059b98ff6eb8e2aaf75d33"
+    },
+    "packageLockSha256": "332052fe70cd764a6a00a38942efdbdb9b83ef7ea9b103a051ff7c20f9a44ea0",
+    "channel": {
+      "blockHash": "0766e9bfde8ba939fcb9babc6b215cb0fc459662fa9d9f4c3d55b99dca65658f",
+      "batchTimeout": "1s",
+      "batchSize": {
+        "absolute_max_bytes": 103809024,
+        "max_message_count": 10,
+        "preferred_max_bytes": 524288
+      },
+      "consensus": "etcdraft",
+      "channelCapabilities": {
+        "V2_0": {}
+      },
+      "applicationCapabilities": {
+        "V2_5": {}
+      }
+    },
+    "containers": [
+      {
+        "name": "g10-fabric-v1-orderer",
+        "id": "42bbc80c0c4df7cb426d0a2c410860b01095063a73d8dad7e5828053b508f0d3",
+        "image": "hyperledger/fabric-orderer:2.5.17@sha256:1d6785e13a50d9a37e75cea57086df741e4f5b7e28d55428ccdaff47ddabd11e",
+        "imageId": "sha256:1d6785e13a50d9a37e75cea57086df741e4f5b7e28d55428ccdaff47ddabd11e",
+        "startedAt": "2026-12-24T13:39:04.363556898Z",
+        "cpuLimitNanoCpus": 0,
+        "cpuSet": "",
+        "memoryLimit": 0
+      },
+      {
+        "name": "g10-fabric-v1-peer1",
+        "id": "12505f513a4eefe86666af8034055b6f59ba15e515ca4fd0947502528c8307d2",
+        "image": "hyperledger/fabric-peer:2.5.17@sha256:f73e872bbc527bd894a228ec98864f34f54078ae82ac235255b84e772a199952",
+        "imageId": "sha256:f73e872bbc527bd894a228ec98864f34f54078ae82ac235255b84e772a199952",
+        "startedAt": "2026-12-24T13:39:04.361823398Z",
+        "cpuLimitNanoCpus": 0,
+        "cpuSet": "",
+        "memoryLimit": 0
+      },
+      {
+        "name": "g10-fabric-v1-peer2",
+        "id": "bebb6a712d8c634e66bf46cccd660b8683832a675fba31d0b14bca66d3d882ad",
+        "image": "hyperledger/fabric-peer:2.5.17@sha256:f73e872bbc527bd894a228ec98864f34f54078ae82ac235255b84e772a199952",
+        "imageId": "sha256:f73e872bbc527bd894a228ec98864f34f54078ae82ac235255b84e772a199952",
+        "startedAt": "2026-12-24T13:39:04.358606298Z",
+        "cpuLimitNanoCpus": 0,
+        "cpuSet": "",
+        "memoryLimit": 0
+      },
+      {
+        "name": "g10-fabric-v1-chaincode1",
+        "id": "a3a4434e30d350e8436f20deb57d7a6d529961a09e954a5381e5579c7c23df5c",
+        "image": "g10-fabric-v1-chaincode:1.0.0",
+        "imageId": "sha256:0a0ff6a155295da327b40d5676908333a5935611747ceeb48082cc866aa75125",
+        "startedAt": "2026-12-24T13:39:07.036961592Z",
+        "cpuLimitNanoCpus": 0,
+        "cpuSet": "",
+        "memoryLimit": 0
+      },
+      {
+        "name": "g10-fabric-v1-chaincode2",
+        "id": "8c44dd46362cb5092048a21c4e3b524ac8660fdd8cc5550a219b2372a2b1bc8e",
+        "image": "g10-fabric-v1-chaincode:1.0.0",
+        "imageId": "sha256:0a0ff6a155295da327b40d5676908333a5935611747ceeb48082cc866aa75125",
+        "startedAt": "2026-12-24T13:39:07.038488292Z",
+        "cpuLimitNanoCpus": 0,
+        "cpuSet": "",
+        "memoryLimit": 0
+      }
+    ],
+    "resourceSamplingMilliseconds": 1000,
+    "clientPlacement": "Caliper manager and 2 workers share the WSL host with all Fabric containers; no CPU pinning or isolation added."
+  },
+  "baselineFileHashes": {
+    ".gitignore": "d53e436c88616f2c782770ed439afe635d61470014ba176e5a6ba3831ca0bbf5",
+    ".nvmrc": "72df8dcea0a6cf434d945e2e2999202bcefbc548d7ccc4aabb9ad94e23c9ed29",
+    "GUIDE_INSTALLATION.md": "2d67bb82e2aa3ad7bac4f1c8d19528ae378e66cba1b831480c80ef35b48bace1",
+    "README.md": "6124274f1e111aa10a9d45944e3eae273531a596ccbe62dfbd1dd8b35d1bbbba",
+    "circuits/circuit.circom": "df2ab9500133643ad210e4e69b49155872ce7677e476e2808f5fee3b259be1c8",
+    "circuits/merkleTree.circom": "5d104e111ec840f51629c59645de1074db6cd6b7be72c32e126d51af0c6ad849",
+    "contracts/Verifier.sol": "a4fb7be64b4d55915c67f0303c6a6ae7b7baf70a229ead85aa0f83e393571a04",
+    "ethereum-v1/.gitignore": "ced2a66d802b726d22848c7b5af33b5e474e78a6a9f1fb0f50eddaf74de20089",
+    "ethereum-v1/README.md": "49ebb9708429d5f34006898ad20896c8cd330da2d820e2b13ff341f9e2f84604",
+    "ethereum-v1/contracts/AssetLending.sol": "15614eb365d7e39c7af79bc6917713bf235a74c2645cd9c6e33cd5ac972c6f5a",
+    "ethereum-v1/hardhat.config.js": "81bbb5b6c00a3d95cf63e1eb8968502f21692b7b7900d5c8e00f0d4fc324227d",
+    "ethereum-v1/package-lock.json": "badac8d952e6fa306fde9527c916370f49e68da6c406daae2dafe56ef3e618c5",
+    "ethereum-v1/package.json": "a8195c3be6dded86ea78e827710454f134d9ccf1c992755e58fb0b4df4642eab",
+    "ethereum-v1/scripts/demo.js": "f5cae1725d16118df56a16485c8bc80f6d1aaa9271c6fc4f2486316aed824aa0",
+    "ethereum-v1/test/AssetLending.js": "12435614ee82219dd949f7e16227acbbdad341c4935f126903f1cdef52228e9f",
+    "fabric-v1/.gitignore": "46c798783e00f1cb3080d91273ddeb80a4563a02de6c34679e6845ec148c582f",
+    "fabric-v1/README.md": "f94310ddd5e6108c3742a474c8f2ee9c6bed87e895739c9429e9829f3d0ed8cb",
+    "fabric-v1/chaincode/.dockerignore": "7c12a77f46e042412273b579d497f70d7ba24c3892a295b393a06c84fc4921c3",
+    "fabric-v1/chaincode/Dockerfile": "abc2fd0bb9027873e0e2d1929033163250bcd4cad69897de7ff77ddafde94011",
+    "fabric-v1/chaincode/index.js": "db14b5804677ede0775a0583544ab8d6af584f3cbbd56da16b82453146af0797",
+    "fabric-v1/chaincode/lib/asset-lending.js": "34bedda15abb69333c8b0cec5837c57f4fa2e55ccda448ee9aab548c60da9f9c",
+    "fabric-v1/chaincode/package-lock.json": "237a5e61067178470c9085b60c7b3f15a495a2985aa0a77b95186849092c5d3e",
+    "fabric-v1/chaincode/package.json": "4fa0333638e8f77d63c93219b58bf8206e749b7f7478b75fba1f9564bff764fb",
+    "fabric-v1/client/cli.js": "4cb08886bdcc334dc00217c3142ae4a48cafea34c167b48b46acb7a54a9b5723",
+    "fabric-v1/client/gateway.js": "705462e5d5e6ff54ddea66e8ef5bc9e1a02bdf7e82caabfa89b191db1d65df8f",
+    "fabric-v1/client/report.js": "d9fc3014a77f1ecf5f426e96dbd7d508b30dfc2837ebf6e1b284aafc3363741c",
+    "fabric-v1/network/compose.yaml": "cfd45fb476f65687199572fc6c82998f41a2ba17c1d3868423ce44b703bdaea8",
+    "fabric-v1/network/configtx.yaml": "da968d3162905790d4ce55ca38944f0d8117939f9a913c0e691d0025bcb46ab8",
+    "fabric-v1/network/crypto-config.yaml": "db92b1876a3c641adbc33efa1d98376abb5d3430a07e600ade2808a4629e04be",
+    "fabric-v1/package-lock.json": "5eacaf7eb631fe0aa6839934f44179d8ab7ebce3acc272a80924c825209c4dc4",
+    "fabric-v1/package.json": "0f07a0a0c419e77340901c695389701703d4013c505842d1d4ebb308b8984e79",
+    "fabric-v1/reports/RESULTS.md": "faf9af5e1d49e4f3fffda0a83b6b3be20b7bdc16b00410bb9783fb31163b770d",
+    "fabric-v1/reports/bootstrap.log": "a77213f247dfe73e571a666a4680a332bb38f67c89727af0d8dc9cc24f53c9b2",
+    "fabric-v1/reports/demo.json": "dd6cfb23ebf0f708c397833b9f07d3e83fcd3ee73bce584fdbc4858cc758770a",
+    "fabric-v1/reports/demo.log": "2898387622e21aaf9f36a55032103e74ee7b98c2d92b223dded6bbc950cc2e48",
+    "fabric-v1/reports/deployment.log": "2e21c656f6972505c2fee74284ae843d4a981ffb4e4e43a106d94fc68ac492ff",
+    "fabric-v1/reports/environment.log": "c225a97c239b196f016cc866585c8c0f10dc0e83348ec4ed7a56e4fe24045ee0",
+    "fabric-v1/reports/ethereum-demo.log": "9aa17a5c2fa33e561fd2916b351c8d66904d5d666fc660bae056b682193776da",
+    "fabric-v1/reports/ethereum-install.log": "330e81b610309a8da6baed87f90210551f4d922c2c49998910bc70a3dd473e16",
+    "fabric-v1/reports/ethereum-tests.log": "7b65e4b514b3d512a1a821f6f5d77f8679d130c7c5c6415a2a2414b758c6de4b",
+    "fabric-v1/reports/functional-tests.json": "eed89d9cb6208694d96d4df0279e55d457fef9cea60ce7d9c74c36212a46bf58",
+    "fabric-v1/reports/functional-tests.tap": "1cdbc45d15c20dc3bb13f757f20d66733c1a603553180159ac2dac12f45bcf47",
+    "fabric-v1/reports/network-up.log": "775998abffb817cea67126488ecb6f699cd668395505bf4747fee8ee6ccaaf35",
+    "fabric-v1/reports/restart.json": "e7cd1c69173dab8b9dfcf020c0b98de9935d20a6aa8aeda3e50d78b95ef62057",
+    "fabric-v1/reports/restart.log": "0dda35f56b511e2b157d1449fc0ed7032a7de0dcc8a7f9be93bd0dd035738aff",
+    "fabric-v1/scripts/bootstrap.sh": "03ddd4de55d431aa6d3669dbbadd5ab7cb6449ec137487606fab8153646be0cd",
+    "fabric-v1/scripts/check-persistence.js": "513ebe97906d4d2272b046324dc35514640dda5393222794be5758cd2a81df27",
+    "fabric-v1/scripts/common.sh": "670adaccc37587e2de428e8d51119f7e16b85d8783ea2c59ee8ca2ca096cea08",
+    "fabric-v1/scripts/demo.js": "41ec786f5a35924ca42e5e4f0ee2e38efdc7e9bb938a106aa045e62b49445cf1",
+    "fabric-v1/scripts/deploy.sh": "b992164d0503dc3c9a2ba029d13a604d2b37c316c86db329f30a371fc387d9a1",
+    "fabric-v1/scripts/environment.sh": "bdd383aae6747a139f4a7698f3c4e0ed16faad2c79f17a1ded32f672ff4d9573",
+    "fabric-v1/scripts/network.sh": "1dfc19f999d137b7cca5cb83e9e3a66a5a0f893264b37d916646b092e93963f9",
+    "fabric-v1/scripts/results.js": "413913ccac23a2254204b7e178c3112de4771d1f6f480cdd48df416242d53f3f",
+    "fabric-v1/scripts/verify.sh": "253a15a3252dabc8da03bceed45c057a7ca8d2299827224ddb1e0094371453d3",
+    "fabric-v1/test/asset-lending.test.js": "462fceff1e7c6f635c5892625af691e9bcd1654b69d3049ce72b3cdb352594d0",
+    "fabric-v1/versions.env": "0e78a5db366e7d462a4aaa9d42d99c2bec67cf4fb1059b98ff6eb8e2aaf75d33",
+    "hardhat.config.js": "a921b1364f8f54c052fadacff43cb9d59fe3265606f1059cf2877a7d3ae76dca",
+    "img/dia.png": "eccf6dcc3b49ba44eed061c98ec81a546d4bfdaa6ff6273ade6b808952435b9f",
+    "img/term.png": "946a282945f7722ee15cab076a2ffd6e9b0c6596f6a71d15a840fc842a16958d",
+    "install.sh": "c992aebeb03d792ad54866f82d00a4cadbcabffe64a6fe343a0b78e12c08bacf",
+    "package-lock.json": "da487de819d4419eccf0a1b26568a8d53978303927d11c7395f2b222defbca32",
+    "package.json": "e34230a2edc77d06ccfd4da526710c37983d96b3bd377e86288c7b3b244a6bd0",
+    "powersOfTau28_hez_final_12.ptau": "dcf4ea473bf14b971ce5f7b7c1d6ce1c41a8ed042cdb75b65ca9178e3a3c7c17",
+    "sample_result.json": "c84fc4a0aa495d6628ba14f294a808f766d2f686d8c28f7ea032c060fd892016",
+    "scripts/getTicket.js": "02b2597242f8d7af805392ea3a5d8176718be6bc9f05a738dc13c51e8c77a703",
+    "scripts/main.js": "f0107e07bb13841e39d3ae04d11dd6753ff8b9c6d7fefdc069f57a42951d5252",
+    "scripts/utils/downloadProof.js": "5f190dee74e774fb0e590cf647ab84007806285ff7f45bfba2d86ddec70adb73",
+    "scripts/utils/genVoterData.js": "145ceb87f0373b28d2ecc8743300e32f0deb42b988a81ebdb1103dfa3f34d764",
+    "scripts/utils/generateProof.js": "2e83537d2897b2011fe99dbed82815239b62413b8e7c57bc34e71f071f1c44fc",
+    "scripts/utils/initiatePoll.js": "270683acffb352e118b6fc5379c5805e603886205ec1b5c65cc4132f1f8b87e1",
+    "scripts/utils/merkleTree.js": "86cc106cc5200bee46fb372dec925631a13612ca786ae8b40c7266d79f85e7bf",
+    "scripts/utils/registerVoter.js": "395434c242b6c3cfe23b4e9a593f8f6ab0ca1cac88a699c604766a1a69f6a3cf",
+    "scripts/utils/verify.js": "852d54b188f68596efb7011d202fec4aca4c38199a9e9929f9c60eff197f832c",
+    "scripts/vote.js": "49a478b3424626bc9edd757607737d173cd3e863fd1cde204083b4880ca1b0af",
+    "setup.sh": "1c70a3eabd6a72e69c63d6f123b7b72df3fcf48c90883fedc51702336e013a9f",
+    "votersList.json": "624a0d578b84581fd887baf8919d30f8d984b3f49821d6e1f1426a7d3d04d486"
+  },
+  "a001Before": {
+    "name": "Ordinateur portable",
+    "available": false,
+    "borrower": "Org1MSP::x509::/C=US/ST=California/L=San Francisco/OU=client/CN=User2@org1.g10.example.com::/C=US/ST=California/L=San Francisco/O=org1.g10.example.com/CN=ca.org1.g10.example.com"
+  }
+}

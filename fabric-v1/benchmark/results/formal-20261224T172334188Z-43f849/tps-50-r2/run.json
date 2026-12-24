@@ -1,0 +1,7 @@
+{
+  "id": "formal-20261224T172334188Z-43f849-tps50-r2",
+  "requestedTps": 50,
+  "repetition": 2,
+  "durationSeconds": 60,
+  "warmupTransactions": 8
+}

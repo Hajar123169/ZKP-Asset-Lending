@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "sharedProtocolId": "groupe10-ethereum-fabric-v1-2026-12-24",
+  "confirmedBy": "Hajar",
+  "confirmationSource": "Imane's explicit message confirming Hajar's official agreement in this conversation",
+  "approved": true,
+  "operation": "borrowAsset",
+  "proofSystem": "none",
+  "requestedTps": [
+    1,
+    5,
+    10,
+    25,
+    50
+  ],
+  "durationSeconds": 60,
+  "repetitions": 3,
+  "warmupTransactions": 8,
+  "warmupDistinctUsers": 8,
+  "waitForWarmupCommits": true,
+  "workers": 2,
+  "measuredUsers": [
+    "hajar",
+    "imane"
+  ],
+  "preparationConcurrency": 20,
+  "resourceSampleMilliseconds": 1000,
+  "cooldownSeconds": 3,
+  "pacing": "Exact transaction count, global uniformly spaced slots, two Caliper workers, shared monotonic 60-second window",
+  "batchTimeout": "1s",
+  "maxMessageCount": 10,
+  "theoreticalMeasuredRequests": 16380,
+  "notes": [
+    "8 additional benchmark-only Org1 client certificates are issued without modifying existing identities or channel MSPs.",
+    "The 8 successful warm-up commits are excluded from metrics; Caliper's own five-second inter-round pause is retained and recorded.",
+    "Measured borrowing uses the existing Hajar and Imane identities; eight distinct additional users are used only for warm-up.",
+    "All baseline and historical result files remain untouched."
+  ]
+}

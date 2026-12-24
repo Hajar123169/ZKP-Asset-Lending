@@ -1,0 +1,9 @@
+{
+  "startedAt": "2026-12-24T17:29:28.551Z",
+  "finishedAt": "2026-12-24T17:29:31.243Z",
+  "successfulAssets": 308,
+  "preparedWarmupAssets": 8,
+  "preparedMeasuredAssets": 300,
+  "firstBlockToAudit": 1511,
+  "concurrency": 20
+}

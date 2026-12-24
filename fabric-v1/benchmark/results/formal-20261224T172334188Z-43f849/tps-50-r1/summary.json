@@ -1,0 +1,82 @@
+{
+  "runId": "formal-20261224T172334188Z-43f849-tps50-r1",
+  "requestedTps": 50,
+  "repetition": 1,
+  "measurementSeconds": 60,
+  "warmupSuccessful": 8,
+  "warmupDistinctUsers": 8,
+  "scheduled": 3000,
+  "submittedTotal": 3000,
+  "submittedWithinWindow": 3000,
+  "lateSubmissions": 0,
+  "validTotal": 3000,
+  "validCohort": 3000,
+  "confirmedWithinWindow": 2990,
+  "validDuringDrain": 10,
+  "validWithoutSuccessfulReceipt": 0,
+  "failedOrUnconfirmed": 0,
+  "clientFailures": 0,
+  "submittedTps": 50,
+  "confirmedWithinWindowTps": 49.833333333333336,
+  "validCohortTps": 50,
+  "drainAdjustedTps": 49.971092500871585,
+  "drainSeconds": 0.03470906600000308,
+  "successRate": 1,
+  "meanLatencyMs": 168.00169927133328,
+  "medianLatencyMs": 167.658789,
+  "p95LatencyMs": 270.276213,
+  "meanPacingLagMs": 1.0752994543332792,
+  "p95PacingLagMs": 3.3429099999993923,
+  "windowStartMs": 1798134116999,
+  "windowEndMs": 1798134176999,
+  "resources": {
+    "g10-fabric-v1-peer1": {
+      "samples": 60,
+      "errorSamples": 0,
+      "meanCpuPercent": 54.83025319964875,
+      "peakCpuPercent": 84.94471794871795,
+      "sampledPeakRamMiB": 303.046875,
+      "sampledPeakWorkingSetMiB": 151.3359375
+    },
+    "g10-fabric-v1-chaincode2": {
+      "samples": 60,
+      "errorSamples": 0,
+      "meanCpuPercent": 16.639356528405585,
+      "peakCpuPercent": 27.415741935483872,
+      "sampledPeakRamMiB": 58.87109375,
+      "sampledPeakWorkingSetMiB": 58.87109375
+    },
+    "g10-fabric-v1-chaincode1": {
+      "samples": 60,
+      "errorSamples": 0,
+      "meanCpuPercent": 17.80219679625579,
+      "peakCpuPercent": 30.891307793923385,
+      "sampledPeakRamMiB": 53.7109375,
+      "sampledPeakWorkingSetMiB": 53.7109375
+    },
+    "g10-fabric-v1-orderer": {
+      "samples": 60,
+      "errorSamples": 0,
+      "meanCpuPercent": 13.297735615209973,
+      "peakCpuPercent": 24.83378238341969,
+      "sampledPeakRamMiB": 299.58984375,
+      "sampledPeakWorkingSetMiB": 210.4296875
+    },
+    "g10-fabric-v1-peer2": {
+      "samples": 60,
+      "errorSamples": 0,
+      "meanCpuPercent": 35.885182709593984,
+      "peakCpuPercent": 67.18002670226969,
+      "sampledPeakRamMiB": 294.55078125,
+      "sampledPeakWorkingSetMiB": 144.66796875
+    },
+    "caliper-client": {
+      "samples": 60,
+      "errorSamples": 0,
+      "meanCpuPercent": 62.457332201075644,
+      "peakCpuPercent": 179,
+      "sampledPeakRamMiB": 378.609375,
+      "sampledPeakWorkingSetMiB": null
+    }
+  }
+}

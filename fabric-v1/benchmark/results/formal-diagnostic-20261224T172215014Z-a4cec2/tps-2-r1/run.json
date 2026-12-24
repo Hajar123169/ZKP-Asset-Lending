@@ -1,0 +1,7 @@
+{
+  "id": "formal-diagnostic-20261224T172215014Z-a4cec2-tps2-r1",
+  "requestedTps": 2,
+  "repetition": 1,
+  "durationSeconds": 3,
+  "warmupTransactions": 8
+}

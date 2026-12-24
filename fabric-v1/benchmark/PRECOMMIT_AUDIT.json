@@ -1,0 +1,166 @@
+{
+  "checkedAt": "2026-12-24T18:10:25.748916+00:00",
+  "passed": true,
+  "branch": "feature/pret-fabric-v1",
+  "head": "aaa1a385fca51ec8ba130c0c8fb34a07407afffe",
+  "formalSession": "formal-20261224T172334188Z-43f849",
+  "historicalEvidencePreserved": {
+    "filesChecked": 534,
+    "method": "SHA-256 comparison before and after the audit; all previous result sessions and original tracked files preserved byte-for-byte.",
+    "preexistingUnstagedEdits": [
+      "fabric-v1/reports/demo.json",
+      "fabric-v1/reports/functional-tests.json"
+    ]
+  },
+  "checks": {
+    "lockedLocalDependencyInstall": {
+      "passed": true,
+      "npm": "11.5.1",
+      "caliper": "0.7.1",
+      "method": "Documented bootstrap executed with npm ci; collection dependency lock hash preserved."
+    },
+    "sourceSyntax": {
+      "passed": true,
+      "languages": [
+        "Node.js CommonJS",
+        "Bash",
+        "Python"
+      ]
+    },
+    "unitTests": {
+      "passed": 6,
+      "failed": 0
+    },
+    "originalFormalAuditVerification": {
+      "passed": true,
+      "mode": "--verify-only; saved AUDIT.json was not rewritten."
+    },
+    "exports": {
+      "passed": true,
+      "experiments": 15,
+      "measuredRequests": 16380,
+      "excludedWarmupTransactions": 120,
+      "confirmedWithinWindow": 16311,
+      "validDuringDrain": 69,
+      "lateSubmissions": 0,
+      "failedOrUnconfirmed": 0,
+      "uniqueAssetsIncludingWarmup": 16500,
+      "uniqueRequestsIncludingWarmup": 16500,
+      "preparationValidCommits": 16500,
+      "csvRowCounts": {
+        "experiments.csv": 15,
+        "loads.csv": 5,
+        "aggregate-results.csv": 5,
+        "resources-experiments.csv": 90,
+        "resources-aggregate.csv": 30,
+        "tps-1-r1/transactions.csv": 68,
+        "tps-1-r2/transactions.csv": 68,
+        "tps-1-r3/transactions.csv": 68,
+        "tps-5-r1/transactions.csv": 308,
+        "tps-5-r2/transactions.csv": 308,
+        "tps-5-r3/transactions.csv": 308,
+        "tps-10-r1/transactions.csv": 608,
+        "tps-10-r2/transactions.csv": 608,
+        "tps-10-r3/transactions.csv": 608,
+        "tps-25-r1/transactions.csv": 1508,
+        "tps-25-r2/transactions.csv": 1508,
+        "tps-25-r3/transactions.csv": 1508,
+        "tps-50-r1/transactions.csv": 3008,
+        "tps-50-r2/transactions.csv": 3008,
+        "tps-50-r3/transactions.csv": 3008
+      },
+      "dashboardLinks": 41,
+      "archiveMembers": 19
+    },
+    "liveLedger": {
+      "passed": true,
+      "firstBlock": 1267,
+      "lastBlock": 4728,
+      "blocksRead": 3462,
+      "matchedTransactions": 16500,
+      "expectedTransactions": 16500,
+      "method": "Authenticated read-only filtered-block stream; saved transaction IDs, block numbers and validation codes compared with the live ledger."
+    },
+    "reportReproduction": {
+      "passed": true,
+      "identicalTextArtifacts": [
+        "aggregates-pooled.json",
+        "aggregate-results.csv",
+        "resources-aggregate.json",
+        "resources-aggregate.csv",
+        "RESULTS.md",
+        "dashboard.html"
+      ],
+      "identicalSvgCharts": 6,
+      "identicalPngPixels": [
+        {
+          "name": "debit",
+          "width": 3600,
+          "height": 2701,
+          "pixelSha256": "dde45a7a991f8ea93d5f14fc3ebfe1f62add233ee6b00976bbe402ab90acbe3b"
+        },
+        {
+          "name": "latence",
+          "width": 3600,
+          "height": 2652,
+          "pixelSha256": "619ba5caa87a2759c272f1299a4fa9e57a1afa2e9082159c1c309e64679a5453"
+        },
+        {
+          "name": "cpu",
+          "width": 3600,
+          "height": 2145,
+          "pixelSha256": "88252b2e95d249e76b8ba5f515ee9934bcca80712d69526a6709f709ee975104"
+        },
+        {
+          "name": "ram",
+          "width": 3600,
+          "height": 2051,
+          "pixelSha256": "0e416aecce829a7455b761eff24c70fe8fbe817d63ceaf1f3ebd084b8ca19839"
+        },
+        {
+          "name": "succes",
+          "width": 3600,
+          "height": 2552,
+          "pixelSha256": "33c2825fb4e2aeb09fd496971a37f14082990053de40ca957e04c441d5a329af"
+        },
+        {
+          "name": "tardives",
+          "width": 3600,
+          "height": 2193,
+          "pixelSha256": "7e40f8a3c4c7221b84876657f3195d199d2f834cf1d01349e337633f1d54aacb"
+        }
+      ],
+      "method": "Fresh locked installation; report regenerated in ignored temporary copy using saved raw transactions. Existing formal, pilot and functional reports were not rewritten. Experiments were not rerun."
+    },
+    "safety": {
+      "passed": true,
+      "filesScanned": 491,
+      "textAndArchiveSecretFindings": [],
+      "archiveFilesScanned": 1,
+      "ignoredGeneratedFilesChecked": 12804,
+      "ignorePolicyProbes": 14,
+      "historicalFilesPreserved": 534,
+      "sourceWhitespaceFindings": [],
+      "extensions": {
+        ".gitignore": 1,
+        ".md": 7,
+        ".json": 185,
+        ".cjs": 22,
+        ".csv": 39,
+        ".png": 12,
+        ".svg": 20,
+        ".html": 26,
+        ".zip": 1,
+        ".log": 22,
+        ".jsonl": 154,
+        ".sh": 1,
+        ".py": 1
+      },
+      "bytes": 53971529
+    }
+  },
+  "scope": "Only safe files under fabric-v1/benchmark/ are authorized for staging. Original functional report edits must remain unstaged.",
+  "measurementNote": "The 15 formal experiments were not rerun. Existing raw data, live ledger entries, protocol/source hashes and deterministic report outputs were verified.",
+  "knownFormatting": "Original raw Caliper log whitespace is retained as execution evidence; source files pass whitespace checks.",
+  "commitOrPushPerformed": false
+}

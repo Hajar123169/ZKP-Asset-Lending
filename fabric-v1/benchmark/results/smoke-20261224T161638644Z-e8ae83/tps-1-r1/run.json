@@ -1,0 +1,7 @@
+{
+  "id": "smoke-20261224T161638644Z-e8ae83-tps1-r1",
+  "requestedTps": 1,
+  "repetition": 1,
+  "durationSeconds": 3,
+  "warmupSeconds": 2
+}

@@ -1,0 +1,21 @@
+{
+  "startedAt": "2026-12-24T16:21:18.238Z",
+  "finishedAt": "2026-12-24T16:21:25.107Z",
+  "successfulAssets": 1168,
+  "preparationConcurrency": 20,
+  "identities": {
+    "hajar": "Org1MSP::x509::/C=US/ST=California/L=San Francisco/OU=client/CN=User1@org1.g10.example.com::/C=US/ST=California/L=San Francisco/O=org1.g10.example.com/CN=ca.org1.g10.example.com",
+    "imane": "Org1MSP::x509::/C=US/ST=California/L=San Francisco/OU=client/CN=User2@org1.g10.example.com::/C=US/ST=California/L=San Francisco/O=org1.g10.example.com/CN=ca.org1.g10.example.com"
+  },
+  "firstBlockToAudit": 702,
+  "datasets": {
+    "warmup": {
+      "file": "warmup-dataset.json",
+      "perWorker": 148
+    },
+    "measure": {
+      "file": "measure-dataset.json",
+      "perWorker": 436
+    }
+  }
+}

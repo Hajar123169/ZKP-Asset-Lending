@@ -1,0 +1,323 @@
+2026.12.24-17:30:59.247[32m info [39m [caliper] [cli-launch-manager] 	Set workspace path: /home/imane/ZKP-Asset-Lending/fabric-v1/benchmark
+2026.12.24-17:30:59.248[32m info [39m [caliper] [cli-launch-manager] 	Set benchmark configuration path: /home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/.runtime/formal-20261224T172334188Z-43f849/tps-5-r3/benchmark.json
+2026.12.24-17:30:59.248[32m info [39m [caliper] [cli-launch-manager] 	Set network configuration path: /home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/.runtime/formal-20261224T172334188Z-43f849/tps-5-r3/network.json
+2026.12.24-17:30:59.248[32m info [39m [caliper] [cli-launch-manager] 	Set SUT type: fabric
+2026.12.24-17:30:59.263[32m info [39m [caliper] [benchmark-validator] 	No observer specified, will default to `none`
+2026.12.24-17:30:59.263[32m info [39m [caliper] [caliper-engine] 	Starting benchmark flow
+2026.12.24-17:30:59.263[32m info [39m [caliper] [caliper-engine] 	Skipping start commands due to benchmark flow conditioning
+2026.12.24-17:30:59.263[32m info [39m [caliper] [caliper-engine] 	Skipping initialization phase due to benchmark flow conditioning
+2026.12.24-17:30:59.264[32m info [39m [caliper] [caliper-engine] 	Skipping install smart contract phase due to benchmark flow conditioning
+2026.12.24-17:30:59.372[32m info [39m [caliper] [FabricConnectorFactory] 	Initializing peer gateway connector compatible with installed fabric-gateway SDK: 1.10.0
+2026.12.24-17:30:59.385[32m info [39m [caliper] [IdentityManager] 	Adding hajar (admin=false) as hajar for organization Org1MSP
+2026.12.24-17:30:59.387[32m info [39m [caliper] [IdentityManager] 	Adding imane (admin=false) as imane for organization Org1MSP
+2026.12.24-17:30:59.389[32m info [39m [caliper] [IdentityManager] 	Adding warmup01 (admin=false) as warmup01 for organization Org1MSP
+2026.12.24-17:30:59.391[32m info [39m [caliper] [IdentityManager] 	Adding warmup02 (admin=false) as warmup02 for organization Org1MSP
+2026.12.24-17:30:59.392[32m info [39m [caliper] [IdentityManager] 	Adding warmup03 (admin=false) as warmup03 for organization Org1MSP
+2026.12.24-17:30:59.394[32m info [39m [caliper] [IdentityManager] 	Adding warmup04 (admin=false) as warmup04 for organization Org1MSP
+2026.12.24-17:30:59.395[32m info [39m [caliper] [IdentityManager] 	Adding warmup05 (admin=false) as warmup05 for organization Org1MSP
+2026.12.24-17:30:59.396[32m info [39m [caliper] [IdentityManager] 	Adding warmup06 (admin=false) as warmup06 for organization Org1MSP
+2026.12.24-17:30:59.396[32m info [39m [caliper] [IdentityManager] 	Adding warmup07 (admin=false) as warmup07 for organization Org1MSP
+2026.12.24-17:30:59.397[32m info [39m [caliper] [IdentityManager] 	Adding warmup08 (admin=false) as warmup08 for organization Org1MSP
+2026.12.24-17:30:59.399[32m info [39m [caliper] [monitor.js] 	No resource monitors specified
+2026.12.24-17:30:59.400[32m info [39m [caliper] [default-observer] 	Observer interval set to 5000 milliseconds
+2026.12.24-17:30:59.404[32m info [39m [caliper] [round-orchestrator] 	Preparing worker connections
+2026.12.24-17:30:59.405[32m info [39m [caliper] [worker-orchestrator] 	Launching worker 1 of 2
+2026.12.24-17:30:59.409[32m info [39m [caliper] [worker-orchestrator] 	Launching worker 2 of 2
+2026.12.24-17:30:59.411[32m info [39m [caliper] [worker-orchestrator] 	Messenger not configured, entering configure phase...
+2026.12.24-17:30:59.411[32m info [39m [caliper] [worker-orchestrator] 	No existing workers detected, entering worker launch phase...
+2026.12.24-17:30:59.412[32m info [39m [caliper] [worker-orchestrator] 	Waiting for 2 workers to be connected...
+2026.12.24-17:30:59.752[32m info [39m [caliper] [cli-launch-worker] 	Set workspace path: /home/imane/ZKP-Asset-Lending/fabric-v1/benchmark
+2026.12.24-17:30:59.753[32m info [39m [caliper] [cli-launch-worker] 	Set benchmark configuration path: /home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/.runtime/formal-20261224T172334188Z-43f849/tps-5-r3/benchmark.json
+2026.12.24-17:30:59.753[32m info [39m [caliper] [cli-launch-worker] 	Set network configuration path: /home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/.runtime/formal-20261224T172334188Z-43f849/tps-5-r3/network.json
+2026.12.24-17:30:59.753[32m info [39m [caliper] [cli-launch-worker] 	Set SUT type: fabric
+2026.12.24-17:30:59.758[32m info [39m [caliper] [cli-launch-worker] 	Set workspace path: /home/imane/ZKP-Asset-Lending/fabric-v1/benchmark
+2026.12.24-17:30:59.759[32m info [39m [caliper] [cli-launch-worker] 	Set benchmark configuration path: /home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/.runtime/formal-20261224T172334188Z-43f849/tps-5-r3/benchmark.json
+2026.12.24-17:30:59.760[32m info [39m [caliper] [cli-launch-worker] 	Set network configuration path: /home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/.runtime/formal-20261224T172334188Z-43f849/tps-5-r3/network.json
+2026.12.24-17:30:59.760[32m info [39m [caliper] [cli-launch-worker] 	Set SUT type: fabric
+2026.12.24-17:30:59.793[32m info [39m [caliper] [worker-orchestrator] 	2 workers connected, progressing to worker assignment phase.
+2026.12.24-17:30:59.794[32m info [39m [caliper] [worker-orchestrator] 	Workers currently unassigned, awaiting index assignment...
+2026.12.24-17:30:59.794[32m info [39m [caliper] [worker-orchestrator] 	Waiting for 2 workers to be assigned...
+2026.12.24-17:30:59.822[32m info [39m [caliper] [worker-orchestrator] 	2 workers assigned, progressing to worker initialization phase.
+2026.12.24-17:30:59.823[32m info [39m [caliper] [worker-orchestrator] 	Waiting for 2 workers to be ready...
+2026.12.24-17:30:59.823[32m info [39m [caliper] [worker-message-handler] 	Initializing Worker#0...
+2026.12.24-17:30:59.823[32m info [39m [caliper] [worker-message-handler] 	Initializing Worker#1...
+2026.12.24-17:30:59.931[32m info [39m [caliper] [FabricConnectorFactory] 	Initializing peer gateway connector compatible with installed fabric-gateway SDK: 1.10.0
+2026.12.24-17:30:59.932[32m info [39m [caliper] [FabricConnectorFactory] 	Initializing peer gateway connector compatible with installed fabric-gateway SDK: 1.10.0
+2026.12.24-17:30:59.940[32m info [39m [caliper] [IdentityManager] 	Adding hajar (admin=false) as hajar for organization Org1MSP
+2026.12.24-17:30:59.942[32m info [39m [caliper] [IdentityManager] 	Adding imane (admin=false) as imane for organization Org1MSP
+2026.12.24-17:30:59.943[32m info [39m [caliper] [IdentityManager] 	Adding hajar (admin=false) as hajar for organization Org1MSP
+2026.12.24-17:30:59.944[32m info [39m [caliper] [IdentityManager] 	Adding warmup01 (admin=false) as warmup01 for organization Org1MSP
+2026.12.24-17:30:59.945[32m info [39m [caliper] [IdentityManager] 	Adding imane (admin=false) as imane for organization Org1MSP
+2026.12.24-17:30:59.945[32m info [39m [caliper] [IdentityManager] 	Adding warmup02 (admin=false) as warmup02 for organization Org1MSP
+2026.12.24-17:30:59.946[32m info [39m [caliper] [IdentityManager] 	Adding warmup01 (admin=false) as warmup01 for organization Org1MSP
+2026.12.24-17:30:59.946[32m info [39m [caliper] [IdentityManager] 	Adding warmup03 (admin=false) as warmup03 for organization Org1MSP
+2026.12.24-17:30:59.947[32m info [39m [caliper] [IdentityManager] 	Adding warmup02 (admin=false) as warmup02 for organization Org1MSP
+2026.12.24-17:30:59.947[32m info [39m [caliper] [IdentityManager] 	Adding warmup04 (admin=false) as warmup04 for organization Org1MSP
+2026.12.24-17:30:59.948[32m info [39m [caliper] [IdentityManager] 	Adding warmup03 (admin=false) as warmup03 for organization Org1MSP
+2026.12.24-17:30:59.948[32m info [39m [caliper] [IdentityManager] 	Adding warmup05 (admin=false) as warmup05 for organization Org1MSP
+2026.12.24-17:30:59.948[32m info [39m [caliper] [IdentityManager] 	Adding warmup04 (admin=false) as warmup04 for organization Org1MSP
+2026.12.24-17:30:59.949[32m info [39m [caliper] [IdentityManager] 	Adding warmup06 (admin=false) as warmup06 for organization Org1MSP
+2026.12.24-17:30:59.949[32m info [39m [caliper] [IdentityManager] 	Adding warmup05 (admin=false) as warmup05 for organization Org1MSP
+2026.12.24-17:30:59.949[32m info [39m [caliper] [IdentityManager] 	Adding warmup07 (admin=false) as warmup07 for organization Org1MSP
+2026.12.24-17:30:59.950[32m info [39m [caliper] [IdentityManager] 	Adding warmup06 (admin=false) as warmup06 for organization Org1MSP
+2026.12.24-17:30:59.950[32m info [39m [caliper] [IdentityManager] 	Adding warmup08 (admin=false) as warmup08 for organization Org1MSP
+2026.12.24-17:30:59.950[32m info [39m [caliper] [IdentityManager] 	Adding warmup07 (admin=false) as warmup07 for organization Org1MSP
+2026.12.24-17:30:59.951[32m info [39m [caliper] [IdentityManager] 	Adding warmup08 (admin=false) as warmup08 for organization Org1MSP
+2026.12.24-17:30:59.953[32m info [39m [caliper] [worker-message-handler] 	Worker#0 initialized
+2026.12.24-17:30:59.957[32m info [39m [caliper] [worker-message-handler] 	Worker#1 initialized
+2026.12.24-17:30:59.957[32m info [39m [caliper] [worker-orchestrator] 	2 workers ready, progressing to test preparation phase.
+2026.12.24-17:30:59.957[32m info [39m [caliper] [round-orchestrator] 	Started round 1 (warmup)
+2026.12.24-17:30:59.958[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#1 for Round#0
+2026.12.24-17:30:59.958[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#0 for Round#0
+2026.12.24-17:30:59.974[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user hajar
+2026.12.24-17:30:59.975[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user hajar
+2026.12.24-17:30:59.975[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user imane
+2026.12.24-17:30:59.975[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup01
+2026.12.24-17:30:59.975[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user imane
+2026.12.24-17:30:59.976[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup02
+2026.12.24-17:30:59.976[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup01
+2026.12.24-17:30:59.976[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup03
+2026.12.24-17:30:59.976[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup02
+2026.12.24-17:30:59.976[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup04
+2026.12.24-17:30:59.976[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup03
+2026.12.24-17:30:59.977[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup05
+2026.12.24-17:30:59.977[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup04
+2026.12.24-17:30:59.977[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup06
+2026.12.24-17:30:59.977[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup05
+2026.12.24-17:30:59.977[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup06
+2026.12.24-17:30:59.977[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup07
+2026.12.24-17:30:59.978[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup07
+2026.12.24-17:30:59.978[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup08
+2026.12.24-17:30:59.978[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 0 is starting...
+2026.12.24-17:30:59.978[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup08
+2026.12.24-17:30:59.978[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 0 is starting...
+2026.12.24-17:30:59.979[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user hajar
+2026.12.24-17:30:59.979[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user imane
+2026.12.24-17:30:59.979[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup01
+2026.12.24-17:30:59.979[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup02
+2026.12.24-17:30:59.979[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup03
+2026.12.24-17:30:59.979[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup04
+2026.12.24-17:30:59.979[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup05
+2026.12.24-17:30:59.979[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup06
+2026.12.24-17:30:59.979[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup07
+2026.12.24-17:30:59.979[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup08
+2026.12.24-17:30:59.979[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer Org1MSP_localhost:17051
+2026.12.24-17:30:59.980[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 0 is completed
+2026.12.24-17:30:59.980[32m info [39m [caliper] [worker-message-handler] 	Worker#1 prepared for Round#0
+2026.12.24-17:30:59.981[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user hajar
+2026.12.24-17:30:59.981[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user imane
+2026.12.24-17:30:59.981[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup01
+2026.12.24-17:30:59.981[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup02
+2026.12.24-17:30:59.981[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup03
+2026.12.24-17:30:59.981[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup04
+2026.12.24-17:30:59.981[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup05
+2026.12.24-17:30:59.981[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup06
+2026.12.24-17:30:59.981[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup07
+2026.12.24-17:30:59.981[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup08
+2026.12.24-17:30:59.981[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer Org1MSP_localhost:17051
+2026.12.24-17:30:59.981[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 0 is completed
+2026.12.24-17:30:59.981[32m info [39m [caliper] [worker-message-handler] 	Worker#0 prepared for Round#0
+2026.12.24-17:30:59.982[32m info [39m [caliper] [worker-orchestrator] 	2 workers prepared, progressing to test phase.
+2026.12.24-17:30:59.982[32m info [39m [caliper] [round-orchestrator] 	Monitors successfully started
+2026.12.24-17:30:59.983[32m info [39m [caliper] [worker-message-handler] 	Worker#0 is starting Round#0
+2026.12.24-17:30:59.984[32m info [39m [caliper] [worker-message-handler] 	Worker#1 is starting Round#0
+2026.12.24-17:30:59.988[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user hajar
+2026.12.24-17:30:59.988[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user hajar
+2026.12.24-17:30:59.988[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user imane
+2026.12.24-17:30:59.988[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user imane
+2026.12.24-17:30:59.988[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup01
+2026.12.24-17:30:59.988[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup01
+2026.12.24-17:30:59.988[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup02
+2026.12.24-17:30:59.989[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup02
+2026.12.24-17:30:59.989[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup03
+2026.12.24-17:30:59.989[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup03
+2026.12.24-17:30:59.989[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup04
+2026.12.24-17:30:59.989[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup04
+2026.12.24-17:30:59.989[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup05
+2026.12.24-17:30:59.989[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup05
+2026.12.24-17:30:59.989[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup06
+2026.12.24-17:30:59.989[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup06
+2026.12.24-17:30:59.990[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup07
+2026.12.24-17:30:59.990[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup07
+2026.12.24-17:30:59.990[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup08
+2026.12.24-17:30:59.990[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup08
+2026.12.24-17:30:59.991[32m info [39m [caliper] [caliper-worker] 	Worker #1 starting workload loop
+2026.12.24-17:30:59.991[32m info [39m [caliper] [caliper-worker] 	Worker #0 starting workload loop
+2026.12.24-17:31:02.246[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user hajar
+2026.12.24-17:31:02.246[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user imane
+2026.12.24-17:31:02.246[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup01
+2026.12.24-17:31:02.246[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup02
+2026.12.24-17:31:02.246[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup03
+2026.12.24-17:31:02.246[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup04
+2026.12.24-17:31:02.246[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup05
+2026.12.24-17:31:02.246[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup06
+2026.12.24-17:31:02.246[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup07
+2026.12.24-17:31:02.246[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user hajar
+2026.12.24-17:31:02.246[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup08
+2026.12.24-17:31:02.246[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user imane
+2026.12.24-17:31:02.246[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer Org1MSP_localhost:17051
+2026.12.24-17:31:02.246[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup01
+2026.12.24-17:31:02.246[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup02
+2026.12.24-17:31:02.246[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup03
+2026.12.24-17:31:02.246[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup04
+2026.12.24-17:31:02.247[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup05
+2026.12.24-17:31:02.247[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup06
+2026.12.24-17:31:02.247[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup07
+2026.12.24-17:31:02.247[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup08
+2026.12.24-17:31:02.247[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer Org1MSP_localhost:17051
+2026.12.24-17:31:02.247[32m info [39m [caliper] [worker-message-handler] 	Worker#1 finished Round#0
+2026.12.24-17:31:02.247[32m info [39m [caliper] [worker-message-handler] 	Worker#0 finished Round#0
+2026.12.24-17:31:07.261[32m info [39m [caliper] [default-observer] 	Resetting txCount indicator count
+2026.12.24-17:31:07.261[32m info [39m [caliper] [report-builder] 	### Test result ###
+2026.12.24-17:31:07.265[32m info [39m [caliper] [report-builder] 	
++--------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+| Name   | Succ | Fail | Send Rate (TPS) | Max Latency (s) | Min Latency (s) | Avg Latency (s) | Throughput (TPS) |
+|--------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| warmup | 8    | 0    | 10.7            | 1.16            | 0.41            | 0.79            | 6.9              |
++--------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+
+2026.12.24-17:31:07.265[32m info [39m [caliper] [round-orchestrator] 	Finished round 1 (warmup) in 1.254 seconds
+2026.12.24-17:31:07.266[32m info [39m [caliper] [monitor.js] 	Stopping all monitors
+2026.12.24-17:31:07.266[32m info [39m [caliper] [round-orchestrator] 	Waiting 5 seconds for the next round...
+2026.12.24-17:31:12.271[32m info [39m [caliper] [round-orchestrator] 	Started round 2 (measure)
+2026.12.24-17:31:12.273[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#0 for Round#1
+2026.12.24-17:31:12.274[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#1 for Round#1
+2026.12.24-17:31:12.278[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user hajar
+2026.12.24-17:31:12.278[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user hajar
+2026.12.24-17:31:12.279[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user imane
+2026.12.24-17:31:12.279[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user imane
+2026.12.24-17:31:12.279[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup01
+2026.12.24-17:31:12.279[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup01
+2026.12.24-17:31:12.280[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup02
+2026.12.24-17:31:12.280[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup02
+2026.12.24-17:31:12.280[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup03
+2026.12.24-17:31:12.280[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup03
+2026.12.24-17:31:12.280[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup04
+2026.12.24-17:31:12.280[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup04
+2026.12.24-17:31:12.281[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup05
+2026.12.24-17:31:12.281[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup05
+2026.12.24-17:31:12.281[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup06
+2026.12.24-17:31:12.281[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup06
+2026.12.24-17:31:12.281[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup07
+2026.12.24-17:31:12.281[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup07
+2026.12.24-17:31:12.281[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup08
+2026.12.24-17:31:12.281[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup08
+2026.12.24-17:31:12.282[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 1 is starting...
+2026.12.24-17:31:12.282[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 1 is starting...
+2026.12.24-17:31:12.283[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user hajar
+2026.12.24-17:31:12.284[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user imane
+2026.12.24-17:31:12.284[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup01
+2026.12.24-17:31:12.284[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user hajar
+2026.12.24-17:31:12.284[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup02
+2026.12.24-17:31:12.284[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup03
+2026.12.24-17:31:12.284[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user imane
+2026.12.24-17:31:12.284[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup04
+2026.12.24-17:31:12.284[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup01
+2026.12.24-17:31:12.284[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup02
+2026.12.24-17:31:12.284[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup03
+2026.12.24-17:31:12.284[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup04
+2026.12.24-17:31:12.284[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup05
+2026.12.24-17:31:12.284[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup05
+2026.12.24-17:31:12.284[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup06
+2026.12.24-17:31:12.284[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup06
+2026.12.24-17:31:12.284[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup07
+2026.12.24-17:31:12.284[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup08
+2026.12.24-17:31:12.284[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup07
+2026.12.24-17:31:12.284[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer Org1MSP_localhost:17051
+2026.12.24-17:31:12.284[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup08
+2026.12.24-17:31:12.284[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer Org1MSP_localhost:17051
+2026.12.24-17:31:12.284[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 1 is completed
+2026.12.24-17:31:12.284[32m info [39m [caliper] [worker-message-handler] 	Worker#1 prepared for Round#1
+2026.12.24-17:31:12.284[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 1 is completed
+2026.12.24-17:31:12.284[32m info [39m [caliper] [worker-message-handler] 	Worker#0 prepared for Round#1
+2026.12.24-17:31:12.285[32m info [39m [caliper] [worker-orchestrator] 	2 workers prepared, progressing to test phase.
+2026.12.24-17:31:12.285[32m info [39m [caliper] [round-orchestrator] 	Monitors successfully started
+2026.12.24-17:31:12.286[32m info [39m [caliper] [worker-message-handler] 	Worker#0 is starting Round#1
+2026.12.24-17:31:12.286[32m info [39m [caliper] [worker-message-handler] 	Worker#1 is starting Round#1
+2026.12.24-17:31:12.288[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user hajar
+2026.12.24-17:31:12.288[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user hajar
+2026.12.24-17:31:12.288[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user imane
+2026.12.24-17:31:12.288[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user imane
+2026.12.24-17:31:12.288[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup01
+2026.12.24-17:31:12.289[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup01
+2026.12.24-17:31:12.289[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup02
+2026.12.24-17:31:12.289[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup02
+2026.12.24-17:31:12.289[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup03
+2026.12.24-17:31:12.289[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup03
+2026.12.24-17:31:12.289[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup04
+2026.12.24-17:31:12.289[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup04
+2026.12.24-17:31:12.290[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup05
+2026.12.24-17:31:12.290[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup05
+2026.12.24-17:31:12.290[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup06
+2026.12.24-17:31:12.290[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup06
+2026.12.24-17:31:12.290[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup07
+2026.12.24-17:31:12.290[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup07
+2026.12.24-17:31:12.290[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup08
+2026.12.24-17:31:12.290[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user warmup08
+2026.12.24-17:31:12.291[32m info [39m [caliper] [caliper-worker] 	Worker #1 starting workload loop
+2026.12.24-17:31:12.291[32m info [39m [caliper] [caliper-worker] 	Worker #0 starting workload loop
+2026.12.24-17:31:17.289[32m info [39m [caliper] [default-observer] 	[measure Round 1 Transaction Info] - Submitted: 13 Succ: 11 Fail:0 Unfinished:2
+2026.12.24-17:31:22.289[32m info [39m [caliper] [default-observer] 	[measure Round 1 Transaction Info] - Submitted: 38 Succ: 34 Fail:0 Unfinished:4
+2026.12.24-17:31:27.291[32m info [39m [caliper] [default-observer] 	[measure Round 1 Transaction Info] - Submitted: 63 Succ: 62 Fail:0 Unfinished:1
+2026.12.24-17:31:32.292[32m info [39m [caliper] [default-observer] 	[measure Round 1 Transaction Info] - Submitted: 88 Succ: 84 Fail:0 Unfinished:4
+2026.12.24-17:31:37.293[32m info [39m [caliper] [default-observer] 	[measure Round 1 Transaction Info] - Submitted: 113 Succ: 112 Fail:0 Unfinished:1
+2026.12.24-17:31:42.294[32m info [39m [caliper] [default-observer] 	[measure Round 1 Transaction Info] - Submitted: 138 Succ: 135 Fail:0 Unfinished:3
+2026.12.24-17:31:47.296[32m info [39m [caliper] [default-observer] 	[measure Round 1 Transaction Info] - Submitted: 163 Succ: 158 Fail:0 Unfinished:5
+2026.12.24-17:31:52.297[32m info [39m [caliper] [default-observer] 	[measure Round 1 Transaction Info] - Submitted: 188 Succ: 186 Fail:0 Unfinished:2
+2026.12.24-17:31:57.298[32m info [39m [caliper] [default-observer] 	[measure Round 1 Transaction Info] - Submitted: 213 Succ: 209 Fail:0 Unfinished:4
+2026.12.24-17:32:02.299[32m info [39m [caliper] [default-observer] 	[measure Round 1 Transaction Info] - Submitted: 238 Succ: 238 Fail:0 Unfinished:0
+2026.12.24-17:32:07.300[32m info [39m [caliper] [default-observer] 	[measure Round 1 Transaction Info] - Submitted: 263 Succ: 261 Fail:0 Unfinished:2
+2026.12.24-17:32:12.302[32m info [39m [caliper] [default-observer] 	[measure Round 1 Transaction Info] - Submitted: 288 Succ: 284 Fail:0 Unfinished:4
+2026.12.24-17:32:14.896[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user hajar
+2026.12.24-17:32:14.896[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user imane
+2026.12.24-17:32:14.896[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup01
+2026.12.24-17:32:14.896[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup02
+2026.12.24-17:32:14.896[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup03
+2026.12.24-17:32:14.896[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup04
+2026.12.24-17:32:14.896[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup05
+2026.12.24-17:32:14.896[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup06
+2026.12.24-17:32:14.896[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup07
+2026.12.24-17:32:14.897[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup08
+2026.12.24-17:32:14.897[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer Org1MSP_localhost:17051
+2026.12.24-17:32:14.897[32m info [39m [caliper] [worker-message-handler] 	Worker#0 finished Round#1
+2026.12.24-17:32:14.898[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user hajar
+2026.12.24-17:32:14.898[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user imane
+2026.12.24-17:32:14.898[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup01
+2026.12.24-17:32:14.898[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup02
+2026.12.24-17:32:14.898[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup03
+2026.12.24-17:32:14.899[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup04
+2026.12.24-17:32:14.899[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup05
+2026.12.24-17:32:14.899[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup06
+2026.12.24-17:32:14.899[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup07
+2026.12.24-17:32:14.899[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user warmup08
+2026.12.24-17:32:14.899[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer Org1MSP_localhost:17051
+2026.12.24-17:32:14.899[32m info [39m [caliper] [worker-message-handler] 	Worker#1 finished Round#1
+2026.12.24-17:32:19.900[32m info [39m [caliper] [default-observer] 	Resetting txCount indicator count
+2026.12.24-17:32:19.901[32m info [39m [caliper] [report-builder] 	### Test result ###
+2026.12.24-17:32:19.903[32m info [39m [caliper] [report-builder] 	
++---------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+| Name    | Succ | Fail | Send Rate (TPS) | Max Latency (s) | Min Latency (s) | Avg Latency (s) | Throughput (TPS) |
+|---------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| measure | 300  | 0    | 5.0             | 1.06            | 0.04            | 0.58            | 5.0              |
++---------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+
+2026.12.24-17:32:19.904[32m info [39m [caliper] [round-orchestrator] 	Finished round 2 (measure) in 61.606 seconds
+2026.12.24-17:32:19.904[32m info [39m [caliper] [monitor.js] 	Stopping all monitors
+2026.12.24-17:32:19.904[32m info [39m [caliper] [report-builder] 	### All test results ###
+2026.12.24-17:32:19.905[32m info [39m [caliper] [report-builder] 	
++---------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+| Name    | Succ | Fail | Send Rate (TPS) | Max Latency (s) | Min Latency (s) | Avg Latency (s) | Throughput (TPS) |
+|---------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| warmup  | 8    | 0    | 10.7            | 1.16            | 0.41            | 0.79            | 6.9              |
+|---------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| measure | 300  | 0    | 5.0             | 1.06            | 0.04            | 0.58            | 5.0              |
++---------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+
+2026.12.24-17:32:19.912[32m info [39m [caliper] [report-builder] 	Generated report with path /home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/results/formal-20261224T172334188Z-43f849/tps-5-r3/caliper.html
+2026.12.24-17:32:19.912[32m info [39m [caliper] [monitor.js] 	Stopping all monitors
+2026.12.24-17:32:19.912[32m info [39m [caliper] [worker-orchestrator] 	Sending exit message to connected workers
+2026.12.24-17:32:19.913[32m info [39m [caliper] [round-orchestrator] 	Benchmark finished in 79.956 seconds. Total rounds: 2. Successful rounds: 2. Failed rounds: 0.
+2026.12.24-17:32:19.913[32m info [39m [caliper] [caliper-engine] 	Skipping end command due to benchmark flow conditioning
+2026.12.24-17:32:19.913[32m info [39m [caliper] [cli-launch-manager] 	Benchmark successfully finished!
+2026.12.24-17:32:19.913[32m info [39m [caliper] [worker-message-handler] 	Worker#0 is exiting
+2026.12.24-17:32:19.913[32m info [39m [caliper] [worker-message-handler] 	Worker#1 is exiting

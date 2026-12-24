@@ -1,0 +1,2 @@
+"runId","requestedTps","repetition","measurementSeconds","warmupSeconds","scheduledRequests","submitted","confirmedValid","failedOrUnconfirmed","clientFailures","boundaryExtraSubmissions","submittedTps","confirmedValidTps","confirmedWithinWindowTps","drainAdjustedValidTps","successRate","meanCommitLatencyMs","p95CommitLatencyMs","drainSeconds"
+"smoke-20261224T161638644Z-e8ae83-tps1-r1","1","1","3","2","3","4","4","0","0","2","1.3333333333333333","1.3333333333333333","0.6666666666666666","1.3119055428009183","1","1051.0681950000003","1054.0875950000009","0.049"

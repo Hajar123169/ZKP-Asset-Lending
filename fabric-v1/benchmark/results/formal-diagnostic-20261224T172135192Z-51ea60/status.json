@@ -1,0 +1,10 @@
+{
+  "completedAt": "2026-12-24T17:21:35.976Z",
+  "complete": false,
+  "preservedBaselineAndHistoricalEvidence": true,
+  "completedExperiments": 0,
+  "expectedExperiments": 1,
+  "measuredRequests": 0,
+  "expectedMeasuredRequests": 6,
+  "error": "GatewayError: 9 FAILED_PRECONDITION: evaluate call to endorser returned error: error validating proposal: access denied: channel [assetlending] creator org unknown, creator is malformed\n    at newGatewayError (/home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/node_modules/@hyperledger/fabric-gateway/dist/gatewayerror.js:54:12)\n    at Object.callback (/home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/node_modules/@hyperledger/fabric-gateway/dist/client.js:102:60)\n    at Object.onReceiveStatus (/home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/node_modules/@grpc/grpc-js/build/src/client.js:193:36)\n    at Object.onReceiveStatus (/home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/node_modules/@grpc/grpc-js/build/src/client-interceptors.js:367:141)\n    at Object.onReceiveStatus (/home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/node_modules/@grpc/grpc-js/build/src/client-interceptors.js:327:181)\n    at /home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/node_modules/@grpc/grpc-js/build/src/resolving-call.js:135:78\n    at process.processTicksAndRejections (node:internal/process/task_queues:84:11)"
+}

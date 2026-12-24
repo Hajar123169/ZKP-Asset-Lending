@@ -1,0 +1,23 @@
+{
+  "capturedAt": "2026-12-24T16:24:46.954Z",
+  "note": "Source snapshot after collection; workload, runner and metrics were unchanged during the pilot. Audit and documentation were completed after collection.",
+  "hashes": {
+    ".gitignore": "46989b77d56b2e035696734b64adb16722b6470f1ccecb2e2d03e0fb2ce9d804",
+    "README.md": "638fb7841fb2246b1ba6609973b175d0c8dffaf70045aee824b0ecda8e04b666",
+    "lib/common.cjs": "a9ffcf48a6939c188854b70e79fb0799e60e0b04311281bf0af8a52135b4c5b3",
+    "lib/ledger.cjs": "7ef8c2d58b6147cce9f36366ad4a5a2251469db2b544565d746b14c118e35fe7",
+    "lib/metrics.cjs": "ae4a336c9e67aaccbabf10ec4a3f07069bb71a48bb4dbc8f5db5b7c34ff8d204",
+    "lib/prepare.cjs": "a37f66c221f0814ee69e5db51b89b71b54c88a44b68bb992ba24adb805fb17e3",
+    "lib/resources.cjs": "f94d19720aa083b7ec94bd3f0bcb412b77ea156991ae278b37e2a4cb64156ecb",
+    "package-lock.json": "332052fe70cd764a6a00a38942efdbdb9b83ef7ea9b103a051ff7c20f9a44ea0",
+    "package.json": "20b1878376e5baf16fc6858cf19a88763fdfedfefa974b3ef92d080574b2b057",
+    "protocol-approval.example.json": "bd94b85900b4b8766ef9f0816bb99435d6b1a8b37507e22f2d2ef4098c2bc6e6",
+    "protocol.json": "3881641a064700c560b4e93665c8834fda87dbc6b4d9a8949a5eb03b2cbc96f1",
+    "scripts/audit.cjs": "56629645dba88c10405b57854fd5d50cd59f1ba6a43834a1c0be6c109d051178",
+    "scripts/bootstrap.sh": "ee7c5067f77b74729231ad98683148a999f4d11244b2e37108eabe71f4884967",
+    "scripts/run.cjs": "ad8a898cdae9da7822e31cdf2231a8f7160f4f29b0b668c46688a146dd443781",
+    "scripts/summarize.cjs": "3afd5519be579d1595479e43e325709315cda7ee0f9c03055d22b63c0ed7cfd7",
+    "test/metrics.test.cjs": "7d39ee6f52368e03bc3be992aed77d33817312076371ea249db5c243353e46a6",
+    "workloads/borrow.cjs": "c437fb7cb4d1f9d03973c6b5b14f2cb9203b71246e3d6b2f33bf7fb6672df414"
+  }
+}

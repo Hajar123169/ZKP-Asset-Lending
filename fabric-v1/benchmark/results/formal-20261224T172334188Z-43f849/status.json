@@ -1,0 +1,10 @@
+{
+  "completedAt": "2026-12-24T17:46:31.355Z",
+  "complete": true,
+  "preservedBaselineAndHistoricalEvidence": true,
+  "completedExperiments": 15,
+  "expectedExperiments": 15,
+  "measuredRequests": 16380,
+  "expectedMeasuredRequests": 16380,
+  "error": null
+}

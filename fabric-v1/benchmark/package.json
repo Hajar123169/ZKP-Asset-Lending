@@ -1,0 +1,28 @@
+{
+  "name": "groupe10-fabric-v1-benchmark",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22",
+    "npm": ">=11.5.1"
+  },
+  "scripts": {
+    "pilot": "node scripts/run.cjs pilot",
+    "formal": "node scripts/formal-launch.cjs",
+    "summarize": "node scripts/summarize.cjs",
+    "test": "node --test test/*.test.cjs",
+    "bootstrap": "bash scripts/bootstrap.sh",
+    "formal:report": "node scripts/formal-report.cjs",
+    "formal:audit": "node scripts/formal-audit.cjs"
+  },
+  "dependencies": {
+    "@hyperledger/caliper-cli": "0.7.1",
+    "@hyperledger/caliper-core": "0.7.1",
+    "@hyperledger/caliper-fabric": "0.7.1",
+    "@hyperledger/fabric-gateway": "1.10.0",
+    "@grpc/grpc-js": "1.14.3",
+    "vega": "6.2.0",
+    "sharp": "0.34.5"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "startMonoNs": "15147902482305",
+  "startMs": 1798133651074,
+  "durationSeconds": 60,
+  "requestedTps": 10,
+  "warmupSuccessful": 8,
+  "warmupUsers": 8,
+  "warmupLatestFinishMs": 1798133638463
+}

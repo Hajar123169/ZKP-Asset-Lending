@@ -1,0 +1,53 @@
+{
+  "test": {
+    "name": "Fabric V1 formal formal-20261224T172334188Z-43f849-tps5-r2",
+    "description": "8 distinct-user successful warm-up commits; exact-count uniformly paced successful borrowing; 60-second monotonic measurement window; no ZKP",
+    "workers": {
+      "type": "local",
+      "number": 2
+    },
+    "rounds": [
+      {
+        "label": "warmup",
+        "txNumber": 8,
+        "rateControl": {
+          "type": "fixed-rate",
+          "opts": {
+            "tps": 8
+          }
+        },
+        "workload": {
+          "module": "/home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/workloads/formal-borrow.cjs",
+          "arguments": {
+            "phase": "warmup",
+            "dataset": "/home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/.runtime/formal-20261224T172334188Z-43f849/tps-5-r2/warmup-dataset.json",
+            "outputDir": "/home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/results/formal-20261224T172334188Z-43f849/tps-5-r2",
+            "clockFile": "/home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/.runtime/formal-20261224T172334188Z-43f849/tps-5-r2/measurement-clock.json"
+          }
+        }
+      },
+      {
+        "label": "measure",
+        "txNumber": 300,
+        "rateControl": {
+          "type": "/home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/rate-controls/strict-window.cjs",
+          "opts": {
+            "tps": 5,
+            "durationSeconds": 60,
+            "clockFile": "/home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/.runtime/formal-20261224T172334188Z-43f849/tps-5-r2/measurement-clock.json",
+            "outputDir": "/home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/results/formal-20261224T172334188Z-43f849/tps-5-r2"
+          }
+        },
+        "workload": {
+          "module": "/home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/workloads/formal-borrow.cjs",
+          "arguments": {
+            "phase": "measure",
+            "dataset": "/home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/.runtime/formal-20261224T172334188Z-43f849/tps-5-r2/measure-dataset.json",
+            "outputDir": "/home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/results/formal-20261224T172334188Z-43f849/tps-5-r2",
+            "clockFile": "/home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/.runtime/formal-20261224T172334188Z-43f849/tps-5-r2/measurement-clock.json"
+          }
+        }
+      }
+    ]
+  }
+}

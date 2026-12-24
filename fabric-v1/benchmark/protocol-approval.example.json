@@ -1,0 +1,16 @@
+{
+  "confirmedBy": null,
+  "confirmedAt": null,
+  "sharedProtocolId": null,
+  "requestedTps": [
+    1,
+    5,
+    10,
+    25,
+    50
+  ],
+  "durationSeconds": 60,
+  "repetitions": 3,
+  "warmupSeconds": 10,
+  "notes": "Template only. This is not approval. Populate only after Hajar actually confirms the common protocol."
+}

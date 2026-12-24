@@ -1,0 +1,17 @@
+# Installed dependencies and local execution artifacts.
+.runtime/
+node_modules/
+*.tmp
+
+# Exported wallets, identities and network material remain local.
+/wallet/
+/wallets/
+/credentials/
+/identities/
+/crypto/
+/organizations/
+/msp/
+/tls/
+/channel-artifacts/
+/downloads/
+/logs/

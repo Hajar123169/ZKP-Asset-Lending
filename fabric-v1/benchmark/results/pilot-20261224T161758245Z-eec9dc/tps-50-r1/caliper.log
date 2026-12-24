@@ -1,0 +1,167 @@
+2026.12.24-16:22:42.360[32m info [39m [caliper] [cli-launch-manager] 	Set workspace path: /home/imane/ZKP-Asset-Lending/fabric-v1/benchmark
+2026.12.24-16:22:42.361[32m info [39m [caliper] [cli-launch-manager] 	Set benchmark configuration path: /home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/.runtime/pilot-20261224T161758245Z-eec9dc/tps-50-r1/benchmark.json
+2026.12.24-16:22:42.361[32m info [39m [caliper] [cli-launch-manager] 	Set network configuration path: /home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/.runtime/pilot-20261224T161758245Z-eec9dc/tps-50-r1/network.json
+2026.12.24-16:22:42.361[32m info [39m [caliper] [cli-launch-manager] 	Set SUT type: fabric
+2026.12.24-16:22:42.376[32m info [39m [caliper] [benchmark-validator] 	No observer specified, will default to `none`
+2026.12.24-16:22:42.377[32m info [39m [caliper] [caliper-engine] 	Starting benchmark flow
+2026.12.24-16:22:42.377[32m info [39m [caliper] [caliper-engine] 	Skipping start commands due to benchmark flow conditioning
+2026.12.24-16:22:42.377[32m info [39m [caliper] [caliper-engine] 	Skipping initialization phase due to benchmark flow conditioning
+2026.12.24-16:22:42.377[32m info [39m [caliper] [caliper-engine] 	Skipping install smart contract phase due to benchmark flow conditioning
+2026.12.24-16:22:42.481[32m info [39m [caliper] [FabricConnectorFactory] 	Initializing peer gateway connector compatible with installed fabric-gateway SDK: 1.10.0
+2026.12.24-16:22:42.494[32m info [39m [caliper] [IdentityManager] 	Adding hajar (admin=false) as hajar for organization Org1MSP
+2026.12.24-16:22:42.496[32m info [39m [caliper] [IdentityManager] 	Adding imane (admin=false) as imane for organization Org1MSP
+2026.12.24-16:22:42.498[32m info [39m [caliper] [monitor.js] 	No resource monitors specified
+2026.12.24-16:22:42.499[32m info [39m [caliper] [default-observer] 	Observer interval set to 5000 milliseconds
+2026.12.24-16:22:42.503[32m info [39m [caliper] [round-orchestrator] 	Preparing worker connections
+2026.12.24-16:22:42.503[32m info [39m [caliper] [worker-orchestrator] 	Launching worker 1 of 2
+2026.12.24-16:22:42.508[32m info [39m [caliper] [worker-orchestrator] 	Launching worker 2 of 2
+2026.12.24-16:22:42.510[32m info [39m [caliper] [worker-orchestrator] 	Messenger not configured, entering configure phase...
+2026.12.24-16:22:42.510[32m info [39m [caliper] [worker-orchestrator] 	No existing workers detected, entering worker launch phase...
+2026.12.24-16:22:42.511[32m info [39m [caliper] [worker-orchestrator] 	Waiting for 2 workers to be connected...
+2026.12.24-16:22:42.834[32m info [39m [caliper] [cli-launch-worker] 	Set workspace path: /home/imane/ZKP-Asset-Lending/fabric-v1/benchmark
+2026.12.24-16:22:42.835[32m info [39m [caliper] [cli-launch-worker] 	Set benchmark configuration path: /home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/.runtime/pilot-20261224T161758245Z-eec9dc/tps-50-r1/benchmark.json
+2026.12.24-16:22:42.836[32m info [39m [caliper] [cli-launch-worker] 	Set network configuration path: /home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/.runtime/pilot-20261224T161758245Z-eec9dc/tps-50-r1/network.json
+2026.12.24-16:22:42.836[32m info [39m [caliper] [cli-launch-worker] 	Set SUT type: fabric
+2026.12.24-16:22:42.845[32m info [39m [caliper] [cli-launch-worker] 	Set workspace path: /home/imane/ZKP-Asset-Lending/fabric-v1/benchmark
+2026.12.24-16:22:42.847[32m info [39m [caliper] [cli-launch-worker] 	Set benchmark configuration path: /home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/.runtime/pilot-20261224T161758245Z-eec9dc/tps-50-r1/benchmark.json
+2026.12.24-16:22:42.847[32m info [39m [caliper] [cli-launch-worker] 	Set network configuration path: /home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/.runtime/pilot-20261224T161758245Z-eec9dc/tps-50-r1/network.json
+2026.12.24-16:22:42.847[32m info [39m [caliper] [cli-launch-worker] 	Set SUT type: fabric
+2026.12.24-16:22:42.876[32m info [39m [caliper] [worker-orchestrator] 	2 workers connected, progressing to worker assignment phase.
+2026.12.24-16:22:42.876[32m info [39m [caliper] [worker-orchestrator] 	Workers currently unassigned, awaiting index assignment...
+2026.12.24-16:22:42.876[32m info [39m [caliper] [worker-orchestrator] 	Waiting for 2 workers to be assigned...
+2026.12.24-16:22:42.904[32m info [39m [caliper] [worker-orchestrator] 	2 workers assigned, progressing to worker initialization phase.
+2026.12.24-16:22:42.904[32m info [39m [caliper] [worker-orchestrator] 	Waiting for 2 workers to be ready...
+2026.12.24-16:22:42.905[32m info [39m [caliper] [worker-message-handler] 	Initializing Worker#1...
+2026.12.24-16:22:42.905[32m info [39m [caliper] [worker-message-handler] 	Initializing Worker#0...
+2026.12.24-16:22:43.029[32m info [39m [caliper] [FabricConnectorFactory] 	Initializing peer gateway connector compatible with installed fabric-gateway SDK: 1.10.0
+2026.12.24-16:22:43.037[32m info [39m [caliper] [IdentityManager] 	Adding hajar (admin=false) as hajar for organization Org1MSP
+2026.12.24-16:22:43.039[32m info [39m [caliper] [IdentityManager] 	Adding imane (admin=false) as imane for organization Org1MSP
+2026.12.24-16:22:43.042[32m info [39m [caliper] [worker-message-handler] 	Worker#0 initialized
+2026.12.24-16:22:43.042[32m info [39m [caliper] [FabricConnectorFactory] 	Initializing peer gateway connector compatible with installed fabric-gateway SDK: 1.10.0
+2026.12.24-16:22:43.049[32m info [39m [caliper] [IdentityManager] 	Adding hajar (admin=false) as hajar for organization Org1MSP
+2026.12.24-16:22:43.052[32m info [39m [caliper] [IdentityManager] 	Adding imane (admin=false) as imane for organization Org1MSP
+2026.12.24-16:22:43.053[32m info [39m [caliper] [worker-message-handler] 	Worker#1 initialized
+2026.12.24-16:22:43.054[32m info [39m [caliper] [worker-orchestrator] 	2 workers ready, progressing to test preparation phase.
+2026.12.24-16:22:43.054[32m info [39m [caliper] [round-orchestrator] 	Started round 1 (warmup)
+2026.12.24-16:22:43.056[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#0 for Round#0
+2026.12.24-16:22:43.056[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#1 for Round#0
+2026.12.24-16:22:43.076[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user hajar
+2026.12.24-16:22:43.076[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user hajar
+2026.12.24-16:22:43.076[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user imane
+2026.12.24-16:22:43.077[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 0 is starting...
+2026.12.24-16:22:43.077[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user imane
+2026.12.24-16:22:43.077[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 0 is starting...
+2026.12.24-16:22:43.079[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user hajar
+2026.12.24-16:22:43.079[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user imane
+2026.12.24-16:22:43.079[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer Org1MSP_localhost:17051
+2026.12.24-16:22:43.079[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user hajar
+2026.12.24-16:22:43.080[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user imane
+2026.12.24-16:22:43.080[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer Org1MSP_localhost:17051
+2026.12.24-16:22:43.080[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 0 is completed
+2026.12.24-16:22:43.080[32m info [39m [caliper] [worker-message-handler] 	Worker#1 prepared for Round#0
+2026.12.24-16:22:43.081[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 0 is completed
+2026.12.24-16:22:43.081[32m info [39m [caliper] [worker-message-handler] 	Worker#0 prepared for Round#0
+2026.12.24-16:22:43.081[32m info [39m [caliper] [worker-orchestrator] 	2 workers prepared, progressing to test phase.
+2026.12.24-16:22:43.081[32m info [39m [caliper] [round-orchestrator] 	Monitors successfully started
+2026.12.24-16:22:43.082[32m info [39m [caliper] [worker-message-handler] 	Worker#0 is starting Round#0
+2026.12.24-16:22:43.082[32m info [39m [caliper] [worker-message-handler] 	Worker#1 is starting Round#0
+2026.12.24-16:22:43.086[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user hajar
+2026.12.24-16:22:43.086[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user hajar
+2026.12.24-16:22:43.087[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user imane
+2026.12.24-16:22:43.087[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user imane
+2026.12.24-16:22:43.088[32m info [39m [caliper] [caliper-worker] 	Worker #0 starting workload loop
+2026.12.24-16:22:43.088[32m info [39m [caliper] [caliper-worker] 	Worker #1 starting workload loop
+2026.12.24-16:22:48.091[32m info [39m [caliper] [default-observer] 	[warmup Round 0 Transaction Info] - Submitted: 200 Succ: 190 Fail:0 Unfinished:10
+2026.12.24-16:22:53.083[32m info [39m [caliper] [default-observer] 	[warmup Round 0 Transaction Info] - Submitted: 451 Succ: 440 Fail:0 Unfinished:11
+2026.12.24-16:22:55.198[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user hajar
+2026.12.24-16:22:55.198[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user imane
+2026.12.24-16:22:55.198[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer Org1MSP_localhost:17051
+2026.12.24-16:22:55.198[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user hajar
+2026.12.24-16:22:55.198[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user imane
+2026.12.24-16:22:55.198[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer Org1MSP_localhost:17051
+2026.12.24-16:22:55.199[32m info [39m [caliper] [worker-message-handler] 	Worker#0 finished Round#0
+2026.12.24-16:22:55.199[32m info [39m [caliper] [worker-message-handler] 	Worker#1 finished Round#0
+2026.12.24-16:23:00.205[32m info [39m [caliper] [default-observer] 	Resetting txCount indicator count
+2026.12.24-16:23:00.206[32m info [39m [caliper] [report-builder] 	### Test result ###
+2026.12.24-16:23:00.210[32m info [39m [caliper] [report-builder] 	
++--------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+| Name   | Succ | Fail | Send Rate (TPS) | Max Latency (s) | Min Latency (s) | Avg Latency (s) | Throughput (TPS) |
+|--------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| warmup | 502  | 0    | 50.2            | 1.04            | 0.04            | 0.14            | 45.5             |
++--------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+
+2026.12.24-16:23:00.211[32m info [39m [caliper] [round-orchestrator] 	Finished round 1 (warmup) in 11.109 seconds
+2026.12.24-16:23:00.211[32m info [39m [caliper] [monitor.js] 	Stopping all monitors
+2026.12.24-16:23:00.211[32m info [39m [caliper] [round-orchestrator] 	Waiting 5 seconds for the next round...
+2026.12.24-16:23:05.217[32m info [39m [caliper] [round-orchestrator] 	Started round 2 (measure)
+2026.12.24-16:23:05.218[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#0 for Round#1
+2026.12.24-16:23:05.219[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#1 for Round#1
+2026.12.24-16:23:05.223[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user hajar
+2026.12.24-16:23:05.223[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user hajar
+2026.12.24-16:23:05.223[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user imane
+2026.12.24-16:23:05.223[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 1 is starting...
+2026.12.24-16:23:05.224[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user imane
+2026.12.24-16:23:05.224[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 1 is starting...
+2026.12.24-16:23:05.226[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user hajar
+2026.12.24-16:23:05.226[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user imane
+2026.12.24-16:23:05.226[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer Org1MSP_localhost:17051
+2026.12.24-16:23:05.226[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user hajar
+2026.12.24-16:23:05.227[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user imane
+2026.12.24-16:23:05.227[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer Org1MSP_localhost:17051
+2026.12.24-16:23:05.227[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 1 is completed
+2026.12.24-16:23:05.227[32m info [39m [caliper] [worker-message-handler] 	Worker#0 prepared for Round#1
+2026.12.24-16:23:05.227[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 1 is completed
+2026.12.24-16:23:05.227[32m info [39m [caliper] [worker-message-handler] 	Worker#1 prepared for Round#1
+2026.12.24-16:23:05.228[32m info [39m [caliper] [worker-orchestrator] 	2 workers prepared, progressing to test phase.
+2026.12.24-16:23:05.228[32m info [39m [caliper] [round-orchestrator] 	Monitors successfully started
+2026.12.24-16:23:05.228[32m info [39m [caliper] [worker-message-handler] 	Worker#0 is starting Round#1
+2026.12.24-16:23:05.229[32m info [39m [caliper] [worker-message-handler] 	Worker#1 is starting Round#1
+2026.12.24-16:23:05.231[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user hajar
+2026.12.24-16:23:05.231[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user hajar
+2026.12.24-16:23:05.231[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user imane
+2026.12.24-16:23:05.231[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	Generating contract map for user imane
+2026.12.24-16:23:05.232[32m info [39m [caliper] [caliper-worker] 	Worker #0 starting workload loop
+2026.12.24-16:23:05.232[32m info [39m [caliper] [caliper-worker] 	Worker #1 starting workload loop
+2026.12.24-16:23:10.228[32m info [39m [caliper] [default-observer] 	[measure Round 1 Transaction Info] - Submitted: 202 Succ: 190 Fail:0 Unfinished:12
+2026.12.24-16:23:15.229[32m info [39m [caliper] [default-observer] 	[measure Round 1 Transaction Info] - Submitted: 452 Succ: 440 Fail:0 Unfinished:12
+2026.12.24-16:23:20.231[32m info [39m [caliper] [default-observer] 	[measure Round 1 Transaction Info] - Submitted: 702 Succ: 690 Fail:0 Unfinished:12
+2026.12.24-16:23:25.231[32m info [39m [caliper] [default-observer] 	[measure Round 1 Transaction Info] - Submitted: 952 Succ: 940 Fail:0 Unfinished:12
+2026.12.24-16:23:30.232[32m info [39m [caliper] [default-observer] 	[measure Round 1 Transaction Info] - Submitted: 1202 Succ: 1200 Fail:0 Unfinished:2
+2026.12.24-16:23:35.232[32m info [39m [caliper] [default-observer] 	[measure Round 1 Transaction Info] - Submitted: 1452 Succ: 1445 Fail:0 Unfinished:7
+2026.12.24-16:23:37.342[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user hajar
+2026.12.24-16:23:37.343[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user imane
+2026.12.24-16:23:37.343[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer Org1MSP_localhost:17051
+2026.12.24-16:23:37.343[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user hajar
+2026.12.24-16:23:37.343[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gateway for user imane
+2026.12.24-16:23:37.343[32m info [39m [caliper] [connectors/peer-gateway/PeerGateway] 	disconnecting gRpc client at peer Org1MSP_localhost:17051
+2026.12.24-16:23:37.345[32m info [39m [caliper] [worker-message-handler] 	Worker#0 finished Round#1
+2026.12.24-16:23:37.345[32m info [39m [caliper] [worker-message-handler] 	Worker#1 finished Round#1
+2026.12.24-16:23:42.350[32m info [39m [caliper] [default-observer] 	Resetting txCount indicator count
+2026.12.24-16:23:42.350[32m info [39m [caliper] [report-builder] 	### Test result ###
+2026.12.24-16:23:42.351[32m info [39m [caliper] [report-builder] 	
++---------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+| Name    | Succ | Fail | Send Rate (TPS) | Max Latency (s) | Min Latency (s) | Avg Latency (s) | Throughput (TPS) |
+|---------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| measure | 1502 | 0    | 50.1            | 1.05            | 0.04            | 0.13            | 48.4             |
++---------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+
+2026.12.24-16:23:42.351[32m info [39m [caliper] [round-orchestrator] 	Finished round 2 (measure) in 31.109 seconds
+2026.12.24-16:23:42.351[32m info [39m [caliper] [monitor.js] 	Stopping all monitors
+2026.12.24-16:23:42.351[32m info [39m [caliper] [report-builder] 	### All test results ###
+2026.12.24-16:23:42.352[32m info [39m [caliper] [report-builder] 	
++---------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+| Name    | Succ | Fail | Send Rate (TPS) | Max Latency (s) | Min Latency (s) | Avg Latency (s) | Throughput (TPS) |
+|---------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| warmup  | 502  | 0    | 50.2            | 1.04            | 0.04            | 0.14            | 45.5             |
+|---------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| measure | 1502 | 0    | 50.1            | 1.05            | 0.04            | 0.13            | 48.4             |
++---------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+
+2026.12.24-16:23:42.361[32m info [39m [caliper] [report-builder] 	Generated report with path /home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/results/pilot-20261224T161758245Z-eec9dc/tps-50-r1/caliper.html
+2026.12.24-16:23:42.361[32m info [39m [caliper] [monitor.js] 	Stopping all monitors
+2026.12.24-16:23:42.361[32m info [39m [caliper] [worker-orchestrator] 	Sending exit message to connected workers
+2026.12.24-16:23:42.361[32m info [39m [caliper] [round-orchestrator] 	Benchmark finished in 59.307 seconds. Total rounds: 2. Successful rounds: 2. Failed rounds: 0.
+2026.12.24-16:23:42.361[32m info [39m [caliper] [caliper-engine] 	Skipping end command due to benchmark flow conditioning
+2026.12.24-16:23:42.362[32m info [39m [caliper] [cli-launch-manager] 	Benchmark successfully finished!
+2026.12.24-16:23:42.362[32m info [39m [caliper] [worker-message-handler] 	Worker#0 is exiting
+2026.12.24-16:23:42.362[32m info [39m [caliper] [worker-message-handler] 	Worker#1 is exiting

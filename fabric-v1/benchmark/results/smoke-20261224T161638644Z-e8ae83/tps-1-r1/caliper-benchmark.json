@@ -1,0 +1,48 @@
+{
+  "test": {
+    "name": "Fabric V1 borrowAsset smoke-20261224T161638644Z-e8ae83-tps1-r1",
+    "description": "Distinct assets; authenticated borrowers; unchanged 1s BatchTimeout; no ZKP.",
+    "workers": {
+      "type": "local",
+      "number": 2
+    },
+    "rounds": [
+      {
+        "label": "warmup",
+        "txDuration": 2,
+        "rateControl": {
+          "type": "fixed-rate",
+          "opts": {
+            "tps": 1
+          }
+        },
+        "workload": {
+          "module": "/home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/workloads/borrow.cjs",
+          "arguments": {
+            "phase": "warmup",
+            "dataset": "/home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/.runtime/smoke-20261224T161638644Z-e8ae83/tps-1-r1/warmup-dataset.json",
+            "outputDir": "/home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/results/smoke-20261224T161638644Z-e8ae83/tps-1-r1"
+          }
+        }
+      },
+      {
+        "label": "measure",
+        "txDuration": 3,
+        "rateControl": {
+          "type": "fixed-rate",
+          "opts": {
+            "tps": 1
+          }
+        },
+        "workload": {
+          "module": "/home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/workloads/borrow.cjs",
+          "arguments": {
+            "phase": "measure",
+            "dataset": "/home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/.runtime/smoke-20261224T161638644Z-e8ae83/tps-1-r1/measure-dataset.json",
+            "outputDir": "/home/imane/ZKP-Asset-Lending/fabric-v1/benchmark/results/smoke-20261224T161638644Z-e8ae83/tps-1-r1"
+          }
+        }
+      }
+    ]
+  }
+}

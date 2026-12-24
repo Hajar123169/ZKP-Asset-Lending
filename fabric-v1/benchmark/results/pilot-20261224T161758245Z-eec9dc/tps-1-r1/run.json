@@ -1,0 +1,7 @@
+{
+  "id": "pilot-20261224T161758245Z-eec9dc-tps1-r1",
+  "requestedTps": 1,
+  "repetition": 1,
+  "durationSeconds": 30,
+  "warmupSeconds": 10
+}

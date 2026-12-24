@@ -1,0 +1,82 @@
+{
+  "runId": "formal-20261224T172334188Z-43f849-tps1-r3",
+  "requestedTps": 1,
+  "repetition": 3,
+  "measurementSeconds": 60,
+  "warmupSuccessful": 8,
+  "warmupDistinctUsers": 8,
+  "scheduled": 60,
+  "submittedTotal": 60,
+  "submittedWithinWindow": 60,
+  "lateSubmissions": 0,
+  "validTotal": 60,
+  "validCohort": 60,
+  "confirmedWithinWindow": 59,
+  "validDuringDrain": 1,
+  "validWithoutSuccessfulReceipt": 0,
+  "failedOrUnconfirmed": 0,
+  "clientFailures": 0,
+  "submittedTps": 1,
+  "confirmedWithinWindowTps": 0.9833333333333333,
+  "validCohortTps": 1,
+  "drainAdjustedTps": 0.9992990792012297,
+  "drainSeconds": 0.04208474600000045,
+  "successRate": 1,
+  "meanLatencyMs": 663.0031806833335,
+  "medianLatencyMs": 1040.417759,
+  "p95LatencyMs": 1051.654985,
+  "meanPacingLagMs": 0.6176890666666133,
+  "p95PacingLagMs": 1.3536420000018552,
+  "windowStartMs": 1798133212541,
+  "windowEndMs": 1798133272541,
+  "resources": {
+    "g10-fabric-v1-orderer": {
+      "samples": 60,
+      "errorSamples": 0,
+      "meanCpuPercent": 0.3803496447005209,
+      "peakCpuPercent": 0.9416687422166874,
+      "sampledPeakRamMiB": 143.8671875,
+      "sampledPeakWorkingSetMiB": 98.26953125
+    },
+    "g10-fabric-v1-chaincode2": {
+      "samples": 60,
+      "errorSamples": 0,
+      "meanCpuPercent": 0.22188081055716258,
+      "peakCpuPercent": 0.6368961201501877,
+      "sampledPeakRamMiB": 51.4765625,
+      "sampledPeakWorkingSetMiB": 51.4765625
+    },
+    "g10-fabric-v1-peer2": {
+      "samples": 60,
+      "errorSamples": 0,
+      "meanCpuPercent": 2.79264463497011,
+      "peakCpuPercent": 3.7343283582089555,
+      "sampledPeakRamMiB": 155.828125,
+      "sampledPeakWorkingSetMiB": 108.3671875
+    },
+    "g10-fabric-v1-chaincode1": {
+      "samples": 60,
+      "errorSamples": 0,
+      "meanCpuPercent": 0.2567106909080517,
+      "peakCpuPercent": 0.6284144818976279,
+      "sampledPeakRamMiB": 51.3515625,
+      "sampledPeakWorkingSetMiB": 51.3515625
+    },
+    "g10-fabric-v1-peer1": {
+      "samples": 60,
+      "errorSamples": 0,
+      "meanCpuPercent": 3.1081077013223273,
+      "peakCpuPercent": 4.012446675031367,
+      "sampledPeakRamMiB": 159.140625,
+      "sampledPeakWorkingSetMiB": 109.3671875
+    },
+    "caliper-client": {
+      "samples": 60,
+      "errorSamples": 0,
+      "meanCpuPercent": 1.5320566194837635,
+      "peakCpuPercent": 3.9960039960039966,
+      "sampledPeakRamMiB": 308.203125,
+      "sampledPeakWorkingSetMiB": null
+    }
+  }
+}

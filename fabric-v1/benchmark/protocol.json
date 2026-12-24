@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "operation": "borrowAsset",
+  "proofSystem": "none",
+  "requestedTps": [
+    1,
+    5,
+    10,
+    25,
+    50
+  ],
+  "workers": 2,
+  "pilot": {
+    "durationSeconds": 30,
+    "repetitions": 1,
+    "warmupSeconds": 10,
+    "cooldownSeconds": 3
+  },
+  "formal": {
+    "durationSeconds": 60,
+    "repetitions": 3,
+    "warmupSeconds": 10,
+    "cooldownSeconds": 5,
+    "sharedProtocolStatus": "awaiting Ethereum comparison confirmation"
+  },
+  "assetSafetyFactor": 1.15,
+  "preparationConcurrency": 20,
+  "resourceSampleMilliseconds": 1000,
+  "latencyDefinition": "Transaction submission start through confirmed VALID Fabric commit; no proof time.",
+  "notes": [
+    "Pilot protocol is exploratory, not the formal 60-second x 3 protocol.",
+    "BatchTimeout=1s and all deployed baseline settings must remain unchanged.",
+    "Unique assets and uint256 request IDs are partitioned by session, round and worker; setup and warmup are excluded from measured traffic.",
+    "Formal execution requires a separate approved shared protocol file; merely waiting does not imply approval."
+  ]
+}

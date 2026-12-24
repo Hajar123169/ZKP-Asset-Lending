@@ -1,0 +1,82 @@
+{
+  "runId": "formal-20261224T172334188Z-43f849-tps50-r3",
+  "requestedTps": 50,
+  "repetition": 3,
+  "measurementSeconds": 60,
+  "warmupSuccessful": 8,
+  "warmupDistinctUsers": 8,
+  "scheduled": 3000,
+  "submittedTotal": 3000,
+  "submittedWithinWindow": 3000,
+  "lateSubmissions": 0,
+  "validTotal": 3000,
+  "validCohort": 3000,
+  "confirmedWithinWindow": 2990,
+  "validDuringDrain": 10,
+  "validWithoutSuccessfulReceipt": 0,
+  "failedOrUnconfirmed": 0,
+  "clientFailures": 0,
+  "submittedTps": 50,
+  "confirmedWithinWindowTps": 49.833333333333336,
+  "validCohortTps": 50,
+  "drainAdjustedTps": 49.96280881094975,
+  "drainSeconds": 0.044662647999997716,
+  "successRate": 1,
+  "meanLatencyMs": 139.15675560899967,
+  "medianLatencyMs": 140.149765,
+  "p95LatencyMs": 228.915751,
+  "meanPacingLagMs": 0.6117884493333545,
+  "p95PacingLagMs": 1.1168709999999464,
+  "windowStartMs": 1798134321882,
+  "windowEndMs": 1798134381882,
+  "resources": {
+    "g10-fabric-v1-chaincode1": {
+      "samples": 60,
+      "errorSamples": 0,
+      "meanCpuPercent": 10.386189997892195,
+      "peakCpuPercent": 13.402518159806295,
+      "sampledPeakRamMiB": 54.25,
+      "sampledPeakWorkingSetMiB": 54.25
+    },
+    "g10-fabric-v1-chaincode2": {
+      "samples": 60,
+      "errorSamples": 0,
+      "meanCpuPercent": 9.78307722826905,
+      "peakCpuPercent": 12.952542372881357,
+      "sampledPeakRamMiB": 61.4375,
+      "sampledPeakWorkingSetMiB": 61.4375
+    },
+    "g10-fabric-v1-peer1": {
+      "samples": 60,
+      "errorSamples": 0,
+      "meanCpuPercent": 33.14575555071138,
+      "peakCpuPercent": 42.32164648910411,
+      "sampledPeakRamMiB": 378.95703125,
+      "sampledPeakWorkingSetMiB": 164.953125
+    },
+    "g10-fabric-v1-peer2": {
+      "samples": 60,
+      "errorSamples": 0,
+      "meanCpuPercent": 21.323259953300084,
+      "peakCpuPercent": 26.685230024213073,
+      "sampledPeakRamMiB": 368.32421875,
+      "sampledPeakWorkingSetMiB": 156.81640625
+    },
+    "g10-fabric-v1-orderer": {
+      "samples": 60,
+      "errorSamples": 0,
+      "meanCpuPercent": 8.10639512032057,
+      "peakCpuPercent": 10.58186215235792,
+      "sampledPeakRamMiB": 345.02734375,
+      "sampledPeakWorkingSetMiB": 264.73046875
+    },
+    "caliper-client": {
+      "samples": 60,
+      "errorSamples": 0,
+      "meanCpuPercent": 35.89572749229616,
+      "peakCpuPercent": 78.92107892107893,
+      "sampledPeakRamMiB": 379.33203125,
+      "sampledPeakWorkingSetMiB": null
+    }
+  }
+}
