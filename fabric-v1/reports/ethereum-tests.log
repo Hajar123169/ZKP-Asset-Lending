@@ -1,0 +1,26 @@
+
+> groupe10-pret-ethereum-v1@1.0.0 test
+> hardhat test nodejs --network localV1
+
+
+Compiled 1 Solidity file with solc 0.8.39 (evm target: cancun)
+
+Running node:test tests
+
+  AssetLending | sans ZKP
+    ✔ enregistre un ordinateur disponible
+    ✔ réserve à l’administration les ajouts et les autorisations
+    ✔ refuse une référence vide, un doublon et une adresse nulle
+    ✔ refuse le prêt d’un actif inconnu
+    ✔ refuse un compte non inscrit, même avec le code de Hajar
+    ✔ refuse un code incorrect sans consommer la demande
+    ✔ valide un prêt, inscrit son titulaire et émet un événement
+    ✔ empêche le double prêt, puis permet le prêt à une autre personne après retour
+    ✔ réserve le retour à la personne qui a emprunté
+    ✔ refuse la demande déjà validée après retour, puis accepte un nouveau numéro
+    ✔ autorise le retour après révocation et empêche tout nouveau prêt
+
+
+  11 passing (625ms)
+
+

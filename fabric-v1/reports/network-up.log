@@ -1,0 +1,11 @@
+ Container g10-fabric-v1-peer2  Running
+ Container g10-fabric-v1-peer1  Running
+ Container g10-fabric-v1-orderer  Running
+[34m2026-12-24 13:47:18.363 UTC 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+[34m2026-12-24 13:47:18.458 UTC 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+NAME                       IMAGE                                                                                                       COMMAND                  SERVICE      CREATED         STATUS         PORTS
+g10-fabric-v1-chaincode1   g10-fabric-v1-chaincode:1.0.0                                                                               "docker-entrypoint.s…"   chaincode1   8 minutes ago   Up 8 minutes   9999/tcp
+g10-fabric-v1-chaincode2   g10-fabric-v1-chaincode:1.0.0                                                                               "docker-entrypoint.s…"   chaincode2   8 minutes ago   Up 8 minutes   9999/tcp
+g10-fabric-v1-orderer      hyperledger/fabric-orderer:2.5.17@sha256:1d6785e13a50d9a37e75cea57086df741e4f5b7e28d55428ccdaff47ddabd11e   "orderer start"          orderer      8 minutes ago   Up 8 minutes   127.0.0.1:17050->7050/tcp, 127.0.0.1:17053->7053/tcp
+g10-fabric-v1-peer1        hyperledger/fabric-peer:2.5.17@sha256:f73e872bbc527bd894a228ec98864f34f54078ae82ac235255b84e772a199952      "peer node start"        peer1        8 minutes ago   Up 8 minutes   127.0.0.1:17051->7051/tcp
+g10-fabric-v1-peer2        hyperledger/fabric-peer:2.5.17@sha256:f73e872bbc527bd894a228ec98864f34f54078ae82ac235255b84e772a199952      "peer node start"        peer2        8 minutes ago   Up 8 minutes   127.0.0.1:19051->7051/tcp

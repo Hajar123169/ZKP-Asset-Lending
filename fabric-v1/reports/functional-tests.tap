@@ -1,0 +1,142 @@
+
+> groupe10-pret-fabric-v1@1.0.0 test
+> node --test --test-concurrency=1 test/asset-lending.test.js
+
+TAP version 13
+# Subtest: AssetLending | Fabric V1 sans ZKP | real network
+    # Subtest: ETH01 enregistre un ordinateur disponible
+    ok 1 - ETH01 enregistre un ordinateur disponible
+      ---
+      duration_ms: 3135.196052
+      type: 'test'
+      ...
+    # Subtest: ETH02 réserve à l’administration les ajouts et les autorisations
+    ok 2 - ETH02 réserve à l’administration les ajouts et les autorisations
+      ---
+      duration_ms: 3119.307752
+      type: 'test'
+      ...
+    # Subtest: ETH03 refuse une référence vide, un doublon et une identité nulle
+    ok 3 - ETH03 refuse une référence vide, un doublon et une identité nulle
+      ---
+      duration_ms: 3133.133742
+      type: 'test'
+      ...
+    # Subtest: ETH04 refuse le prêt d’un actif inconnu
+    ok 4 - ETH04 refuse le prêt d’un actif inconnu
+      ---
+      duration_ms: 3106.104435
+      type: 'test'
+      ...
+    # Subtest: ETH05 refuse un compte non inscrit, même avec le code de Hajar
+    ok 5 - ETH05 refuse un compte non inscrit, même avec le code de Hajar
+      ---
+      duration_ms: 3173.204733
+      type: 'test'
+      ...
+    # Subtest: ETH06 refuse un code incorrect sans consommer la demande
+    ok 6 - ETH06 refuse un code incorrect sans consommer la demande
+      ---
+      duration_ms: 4154.604609
+      type: 'test'
+      ...
+    # Subtest: ETH07 valide un prêt, inscrit son titulaire et émet un événement
+    ok 7 - ETH07 valide un prêt, inscrit son titulaire et émet un événement
+      ---
+      duration_ms: 4153.856111
+      type: 'test'
+      ...
+    # Subtest: ETH08 empêche le double prêt puis permet un autre emprunteur après retour
+    ok 8 - ETH08 empêche le double prêt puis permet un autre emprunteur après retour
+      ---
+      duration_ms: 6216.440534
+      type: 'test'
+      ...
+    # Subtest: ETH09 réserve le retour à la personne qui a emprunté
+    ok 9 - ETH09 réserve le retour à la personne qui a emprunté
+      ---
+      duration_ms: 5191.369148
+      type: 'test'
+      ...
+    # Subtest: ETH10 refuse le rejeu après retour puis accepte un nouveau numéro
+    ok 10 - ETH10 refuse le rejeu après retour puis accepte un nouveau numéro
+      ---
+      duration_ms: 6208.562454
+      type: 'test'
+      ...
+    # Subtest: ETH11 autorise le retour après révocation et empêche tout nouveau prêt
+    ok 11 - ETH11 autorise le retour après révocation et empêche tout nouveau prêt
+      ---
+      duration_ms: 6217.998064
+      type: 'test'
+      ...
+    # Subtest: refuse un code vide sans consommer la demande
+    ok 12 - refuse un code vide sans consommer la demande
+      ---
+      duration_ms: 4152.235482
+      type: 'test'
+      ...
+    # Subtest: refuse les lectures et retours inconnus et le retour d’un actif libre
+    ok 13 - refuse les lectures et retours inconnus et le retour d’un actif libre
+      ---
+      duration_ms: 3121.369412
+      type: 'test'
+      ...
+    # Subtest: partage les numéros consommés entre tous les actifs d’une même identité
+    ok 14 - partage les numéros consommés entre tous les actifs d’une même identité
+      ---
+      duration_ms: 6221.241631
+      type: 'test'
+      ...
+    # Subtest: permet un code réutilisable avec de nouveaux numéros et met à jour son empreinte
+    ok 15 - permet un code réutilisable avec de nouveaux numéros et met à jour son empreinte
+      ---
+      duration_ms: 9322.980903
+      type: 'test'
+      ...
+    # Subtest: normalise les uint256 et refuse les numéros et empreintes invalides
+    ok 16 - normalise les uint256 et refuse les numéros et empreintes invalides
+      ---
+      duration_ms: 6244.216063
+      type: 'test'
+      ...
+    # Subtest: interdit les permissions admin à Org2 et lie les prêts à une identité signée
+    ok 17 - interdit les permissions admin à Org2 et lie les prêts à une identité signée
+      ---
+      duration_ms: 6231.830613
+      type: 'test'
+      ...
+    # Subtest: rejette un certificat valide signé avec une autre clé privée
+    ok 18 - rejette un certificat valide signé avec une autre clé privée
+      ---
+      duration_ms: 3101.968132
+      type: 'test'
+      ...
+    # Subtest: MVCC empêche deux emprunts concurrents déjà endossés
+    ok 19 - MVCC empêche deux emprunts concurrents déjà endossés
+      ---
+      duration_ms: 4165.595741
+      type: 'test'
+      ...
+# Actual network test report: /home/imane/ZKP-Asset-Lending/fabric-v1/reports/functional-tests.json
+    # Subtest: MVCC empêche le rejeu concurrent du même numéro sur deux actifs
+    ok 20 - MVCC empêche le rejeu concurrent du même numéro sur deux actifs
+      ---
+      duration_ms: 5179.438546
+      type: 'test'
+      ...
+    1..20
+ok 1 - AssetLending | Fabric V1 sans ZKP | real network
+  ---
+  duration_ms: 95710.80096
+  type: 'suite'
+  ...
+1..1
+# tests 20
+# suites 1
+# pass 20
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 96001.599864

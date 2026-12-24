@@ -1,0 +1,41 @@
+# Installed dependencies, official downloads and generated network state.
+node_modules/
+.tools/
+.runtime/
+.runtime-bootstrap.log
+/downloads/
+/channel-artifacts/
+/organizations/
+/crypto/
+/wallet/
+/wallets/
+reports/*.tmp
+
+# Exported signing material and certificates, wherever placed.
+*_sk
+*.pem
+*.key
+*.crt
+*.cert
+*.csr
+*.p12
+*.pfx
+*.jks
+keystore/
+signcerts/
+cacerts/
+tlscacerts/
+
+# Local credentials and authenticated package-manager configuration.
+.env
+.env.*
+!.env.example
+.npmrc
+credentials.json
+credentials/
+
+# Generated Fabric channel and chaincode packages.
+*.block
+*.tx
+*.tgz
+*.tar.gz

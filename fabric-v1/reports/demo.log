@@ -1,0 +1,19 @@
+
+> groupe10-pret-fabric-v1@1.0.0 demo
+> node scripts/demo.js
+
+Fabric local | channel assetlending | Node Gateway | no ZKP
+Fictitious codes are visible in transaction arguments.
+Previous demo loan returned by imane
+Request number for this run: 3
+1. A001 | Ordinateur portable | Disponible
+2. Pret accepte pour Hajar | A001 emprunte
+   VALID transaction: 99c70568c08af77cdc007e2498bd118ee25f35bfc90c1d2d42db4e797e3c3f7f | block: 297 | confirmation ms: 1038.006
+3. Demande d Imane refusee | A001 deja emprunte
+4. Retour par Hajar | A001 disponible
+   VALID transaction: d46cb1c08f31e96c95415968d8f89669428ab755f91efd4bfb40ca03f60c556a | block: 298 | confirmation ms: 1032.751
+5. Ancienne demande de Hajar refusee | numero deja utilise
+6. Pret accepte pour Imane | A001 emprunte
+   VALID transaction: b350c89daa112d19cc77356fdea98f7209aeb33e710ba0adcce377183e2d7147 | block: 299 | confirmation ms: 1037.819
+Demonstration V1 terminee.
+Actual demo report: /home/imane/ZKP-Asset-Lending/fabric-v1/reports/demo.json

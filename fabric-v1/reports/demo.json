@@ -1,0 +1,142 @@
+{
+  "startedAt": "2026-12-24T13:48:57.039Z",
+  "completed": true,
+  "steps": [
+    "1. A001 | Ordinateur portable | Disponible",
+    "2. Pret accepte pour Hajar | A001 emprunte",
+    "3. Demande d Imane refusee | A001 deja emprunte",
+    "4. Retour par Hajar | A001 disponible",
+    "5. Ancienne demande de Hajar refusee | numero deja utilise",
+    "6. Pret accepte pour Imane | A001 emprunte"
+  ],
+  "confirmationTimes": {
+    "returnAsset": {
+      "count": 2,
+      "minMs": 1032.7506379999995,
+      "meanMs": 1036.4513874999998,
+      "medianMs": 1036.4513874999998,
+      "p95Ms": 1040.152137,
+      "maxMs": 1040.152137
+    },
+    "setAuthorization": {
+      "count": 2,
+      "minMs": 1031.7667380000003,
+      "meanMs": 1036.071237,
+      "medianMs": 1036.071237,
+      "p95Ms": 1040.375736,
+      "maxMs": 1040.375736
+    },
+    "borrowAsset": {
+      "count": 2,
+      "minMs": 1037.819437,
+      "meanMs": 1037.912487,
+      "medianMs": 1037.912487,
+      "p95Ms": 1038.005537,
+      "maxMs": 1038.005537
+    }
+  },
+  "transactions": [
+    {
+      "profile": "imane",
+      "function": "returnAsset",
+      "startedAt": "2026-12-24T13:48:57.200Z",
+      "transactionId": "867309a4531283278fdf159b8dc74e29158a72a6dec28fc56b07216ece51cca3",
+      "blockNumber": "294",
+      "validationCode": 0,
+      "successful": true,
+      "endorseMs": 16.081299,
+      "submitMs": 6.896498999999949,
+      "commitWaitMs": 1017.1689390000001,
+      "confirmationMs": 1040.152137
+    },
+    {
+      "profile": "admin",
+      "function": "setAuthorization",
+      "startedAt": "2026-12-24T13:48:58.241Z",
+      "transactionId": "7d567889f46d488fec9f2075c7636caf78da0ed4c54eba780ef785516803c447",
+      "blockNumber": "295",
+      "validationCode": 0,
+      "successful": true,
+      "endorseMs": 12.46839900000009,
+      "submitMs": 5.301798999999846,
+      "commitWaitMs": 1022.6012380000002,
+      "confirmationMs": 1040.375736
+    },
+    {
+      "profile": "admin",
+      "function": "setAuthorization",
+      "startedAt": "2026-12-24T13:48:59.281Z",
+      "transactionId": "3bdf37209aa1a7812c1ff02d86516058b50ed01b9a144942b52fb5e47e842e67",
+      "blockNumber": "296",
+      "validationCode": 0,
+      "successful": true,
+      "endorseMs": 10.518300000000181,
+      "submitMs": 4.5911989999999605,
+      "commitWaitMs": 1016.654039,
+      "confirmationMs": 1031.7667380000003
+    },
+    {
+      "profile": "hajar",
+      "function": "borrowAsset",
+      "startedAt": "2026-12-24T13:49:00.340Z",
+      "transactionId": "99c70568c08af77cdc007e2498bd118ee25f35bfc90c1d2d42db4e797e3c3f7f",
+      "blockNumber": "297",
+      "validationCode": 0,
+      "successful": true,
+      "endorseMs": 14.551899000000049,
+      "submitMs": 3.082499999999982,
+      "commitWaitMs": 1020.3688379999999,
+      "confirmationMs": 1038.005537
+    },
+    {
+      "profile": "imane",
+      "function": "borrowAsset",
+      "startedAt": "2026-12-24T13:49:01.383Z",
+      "transactionId": "20ae80736d3e88dde29e75a98d489e6cbcccf9160186c7d7383299cd3b9cd4ff",
+      "phase": "endorsement",
+      "successful": false,
+      "blockNumber": null,
+      "validationCode": null,
+      "elapsedMs": 6.185198999999557,
+      "error": "10 ABORTED: failed to endorse transaction, see attached details for more info | chaincode response 500, Actif deja emprunte"
+    },
+    {
+      "profile": "hajar",
+      "function": "returnAsset",
+      "startedAt": "2026-12-24T13:49:01.389Z",
+      "transactionId": "d46cb1c08f31e96c95415968d8f89669428ab755f91efd4bfb40ca03f60c556a",
+      "blockNumber": "298",
+      "validationCode": 0,
+      "successful": true,
+      "endorseMs": 11.107699999999568,
+      "submitMs": 3.189400000000205,
+      "commitWaitMs": 1018.4506380000003,
+      "confirmationMs": 1032.7506379999995
+    },
+    {
+      "profile": "hajar",
+      "function": "borrowAsset",
+      "startedAt": "2026-12-24T13:49:02.428Z",
+      "transactionId": "774ac309e8190b90e7027cca848cdb7e7a92b27b20e8848ff5b7330d0003e675",
+      "phase": "endorsement",
+      "successful": false,
+      "blockNumber": null,
+      "validationCode": null,
+      "elapsedMs": 5.138799999999719,
+      "error": "10 ABORTED: failed to endorse transaction, see attached details for more info | chaincode response 500, Demande deja utilisee"
+    },
+    {
+      "profile": "imane",
+      "function": "borrowAsset",
+      "startedAt": "2026-12-24T13:49:02.433Z",
+      "transactionId": "b350c89daa112d19cc77356fdea98f7209aeb33e710ba0adcce377183e2d7147",
+      "blockNumber": "299",
+      "validationCode": 0,
+      "successful": true,
+      "endorseMs": 15.695199000000684,
+      "submitMs": 3.5419999999994616,
+      "commitWaitMs": 1018.5792379999993,
+      "confirmationMs": 1037.819437
+    }
+  ]
+}

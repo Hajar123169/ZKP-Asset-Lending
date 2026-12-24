@@ -1,0 +1,18 @@
+
+> groupe10-pret-ethereum-v1@1.0.0 demo
+> hardhat run scripts/demo.js --network localV1
+
+
+Ethereum local | chainId = 31337
+Contrat AssetLending : 0x5FbDB2315678afecb367f032d93F642f64180aa3
+Les codes des comptes sont fictifs et transmis en clair.
+1. A001 | Ordinateur portable | Disponible
+2. Prêt accepté pour Hajar | A001 emprunté
+   Transaction : 0xc35d9574da3683df52c04c42a0159a8f1b7a6f3a6c818715567aa9c2fdae82c9
+   Gas de l’emprunt : 75303
+3. Demande d’Imane refusée | A001 déjà emprunté
+4. Retour par Hajar | A001 disponible
+   Gas du retour : 26913
+5. Ancienne demande de Hajar refusée | numéro 1 déjà utilisé
+6. Prêt accepté pour Imane | A001 emprunté
+Démonstration V1 terminée.

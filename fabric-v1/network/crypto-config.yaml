@@ -1,0 +1,24 @@
+OrdererOrgs:
+  - Name: Orderer
+    Domain: g10.example.com
+    EnableNodeOUs: true
+    Specs:
+      - Hostname: orderer
+        SANS: [localhost, orderer.g10.example.com]
+PeerOrgs:
+  - Name: Org1
+    Domain: org1.g10.example.com
+    EnableNodeOUs: true
+    Template:
+      Count: 1
+      SANS: [localhost]
+    Users:
+      Count: 3
+  - Name: Org2
+    Domain: org2.g10.example.com
+    EnableNodeOUs: true
+    Template:
+      Count: 1
+      SANS: [localhost]
+    Users:
+      Count: 1

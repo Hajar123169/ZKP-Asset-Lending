@@ -1,0 +1,29 @@
+Docker Compose version 2.40.3+ds1-0ubuntu1
+downloads/hyperledger-fabric-linux-amd64-2.5.17.tar.gz: OK
+downloads/fabric-samples.tar.gz: OK
+docker.io/hyperledger/fabric-peer@sha256:f73e872bbc527bd894a228ec98864f34f54078ae82ac235255b84e772a199952: Pulling from hyperledger/fabric-peer
+Digest: sha256:f73e872bbc527bd894a228ec98864f34f54078ae82ac235255b84e772a199952
+Status: Image is up to date for hyperledger/fabric-peer@sha256:f73e872bbc527bd894a228ec98864f34f54078ae82ac235255b84e772a199952
+docker.io/hyperledger/fabric-peer:2.5.17@sha256:f73e872bbc527bd894a228ec98864f34f54078ae82ac235255b84e772a199952
+docker.io/hyperledger/fabric-orderer@sha256:1d6785e13a50d9a37e75cea57086df741e4f5b7e28d55428ccdaff47ddabd11e: Pulling from hyperledger/fabric-orderer
+Digest: sha256:1d6785e13a50d9a37e75cea57086df741e4f5b7e28d55428ccdaff47ddabd11e
+Status: Image is up to date for hyperledger/fabric-orderer@sha256:1d6785e13a50d9a37e75cea57086df741e4f5b7e28d55428ccdaff47ddabd11e
+docker.io/hyperledger/fabric-orderer:2.5.17@sha256:1d6785e13a50d9a37e75cea57086df741e4f5b7e28d55428ccdaff47ddabd11e
+docker.io/library/node@sha256:4f77a690f2f8946ab16fe1e791a3ac0667ae1c3575c3e4d0d4589e9ed5bfaf3d: Pulling from library/node
+Digest: sha256:4f77a690f2f8946ab16fe1e791a3ac0667ae1c3575c3e4d0d4589e9ed5bfaf3d
+Status: Image is up to date for node@sha256:4f77a690f2f8946ab16fe1e791a3ac0667ae1c3575c3e4d0d4589e9ed5bfaf3d
+docker.io/library/node:22.22.1-bookworm-slim@sha256:4f77a690f2f8946ab16fe1e791a3ac0667ae1c3575c3e4d0d4589e9ed5bfaf3d
+
+added 38 packages in 1s
+
+added 79 packages in 1s
+peer:
+ Version: v2.5.17
+ Commit SHA: 432ca1e
+ Go version: go1.27.5
+ OS/Arch: linux/amd64
+ Chaincode:
+  Base Docker Label: org.hyperledger.fabric
+  Docker Namespace: hyperledger
+
+Samples pinned at 5789681b4f4d24e58fa40f19a69f5496892374b6

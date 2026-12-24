@@ -1,0 +1,106 @@
+
+> groupe10-pret-fabric-v1@1.0.0 down
+> bash scripts/network.sh down
+
+ Container g10-fabric-v1-orderer  Stopping
+ Container g10-fabric-v1-peer1  Stopping
+ Container g10-fabric-v1-peer2  Stopping
+ Container g10-fabric-v1-chaincode1  Stopping
+ Container g10-fabric-v1-chaincode2  Stopping
+ Container g10-fabric-v1-orderer  Stopped
+ Container g10-fabric-v1-orderer  Removing
+ Container g10-fabric-v1-orderer  Removed
+ Container g10-fabric-v1-peer2  Stopped
+ Container g10-fabric-v1-peer2  Removing
+ Container g10-fabric-v1-peer2  Removed
+ Container g10-fabric-v1-peer1  Stopped
+ Container g10-fabric-v1-peer1  Removing
+ Container g10-fabric-v1-peer1  Removed
+ Container g10-fabric-v1-chaincode1  Stopped
+ Container g10-fabric-v1-chaincode1  Removing
+ Container g10-fabric-v1-chaincode1  Removed
+ Container g10-fabric-v1-chaincode2  Stopped
+ Container g10-fabric-v1-chaincode2  Removing
+ Container g10-fabric-v1-chaincode2  Removed
+ Network g10-fabric-v1  Removing
+ Network g10-fabric-v1  Removed
+
+> groupe10-pret-fabric-v1@1.0.0 up
+> bash scripts/network.sh up
+
+ Network g10-fabric-v1  Creating
+ Network g10-fabric-v1  Created
+ Container g10-fabric-v1-orderer  Creating
+ Container g10-fabric-v1-peer1  Creating
+ Container g10-fabric-v1-peer2  Creating
+ Container g10-fabric-v1-orderer  Created
+ Container g10-fabric-v1-peer2  Created
+ Container g10-fabric-v1-peer1  Created
+ Container g10-fabric-v1-orderer  Starting
+ Container g10-fabric-v1-peer1  Starting
+ Container g10-fabric-v1-peer2  Starting
+ Container g10-fabric-v1-peer2  Started
+ Container g10-fabric-v1-orderer  Started
+ Container g10-fabric-v1-peer1  Started
+[34m2026-12-24 13:39:05.677 UTC 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+[34m2026-12-24 13:39:05.767 UTC 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+NAME                    IMAGE                                                                                                       COMMAND             SERVICE   CREATED         STATUS        PORTS
+g10-fabric-v1-orderer   hyperledger/fabric-orderer:2.5.17@sha256:1d6785e13a50d9a37e75cea57086df741e4f5b7e28d55428ccdaff47ddabd11e   "orderer start"     orderer   2 seconds ago   Up 1 second   127.0.0.1:17050->7050/tcp, 127.0.0.1:17053->7053/tcp
+g10-fabric-v1-peer1     hyperledger/fabric-peer:2.5.17@sha256:f73e872bbc527bd894a228ec98864f34f54078ae82ac235255b84e772a199952      "peer node start"   peer1     2 seconds ago   Up 1 second   127.0.0.1:17051->7051/tcp
+g10-fabric-v1-peer2     hyperledger/fabric-peer:2.5.17@sha256:f73e872bbc527bd894a228ec98864f34f54078ae82ac235255b84e772a199952      "peer node start"   peer2     2 seconds ago   Up 1 second   127.0.0.1:19051->7051/tcp
+
+> groupe10-pret-fabric-v1@1.0.0 deploy
+> bash scripts/deploy.sh
+
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+Sending build context to Docker daemon   42.5kB
+Step 1/11 : FROM node:22.22.1-bookworm-slim@sha256:4f77a690f2f8946ab16fe1e791a3ac0667ae1c3575c3e4d0d4589e9ed5bfaf3d
+ ---> 4f77a690f2f8
+Step 2/11 : USER root
+ ---> Using cache
+ ---> e66b754f6be9
+Step 3/11 : WORKDIR /usr/local/chaincode
+ ---> Using cache
+ ---> 020dbd340797
+Step 4/11 : COPY package.json package-lock.json ./
+ ---> Using cache
+ ---> 9d337d0b2114
+Step 5/11 : RUN npm ci --omit=dev --no-audit --no-fund && npm cache clean --force
+ ---> Using cache
+ ---> cdc4f6546ac2
+Step 6/11 : COPY index.js ./
+ ---> Using cache
+ ---> b10f746bac65
+Step 7/11 : COPY lib ./lib
+ ---> Using cache
+ ---> 74f070e5cf38
+Step 8/11 : USER node
+ ---> Using cache
+ ---> 22d20e4b8b1a
+Step 9/11 : ENV CHAINCODE_SERVER_ADDRESS=0.0.0.0:9999
+ ---> Using cache
+ ---> 56ce180fd438
+Step 10/11 : EXPOSE 9999
+ ---> Using cache
+ ---> 6606acab7995
+Step 11/11 : CMD ["sh", "-c", "exec ./node_modules/.bin/fabric-chaincode-node server --chaincode-address \"$CHAINCODE_SERVER_ADDRESS\" --chaincode-id \"$CHAINCODE_ID\""]
+ ---> Using cache
+ ---> 0a0ff6a15529
+Successfully built 0a0ff6a15529
+Successfully tagged g10-fabric-v1-chaincode:1.0.0
+ Container g10-fabric-v1-chaincode2  Creating
+ Container g10-fabric-v1-chaincode1  Creating
+ Container g10-fabric-v1-chaincode2  Created
+ Container g10-fabric-v1-chaincode1  Created
+ Container g10-fabric-v1-chaincode1  Starting
+ Container g10-fabric-v1-chaincode2  Starting
+ Container g10-fabric-v1-chaincode2  Started
+ Container g10-fabric-v1-chaincode1  Started
+Org1 already approved this definition and package.
+Org2 already approved this definition and package.
+true
+Committed chaincode definition for chaincode 'assetlending' on channel 'assetlending':
+Version: 1.0.0, Sequence: 1, Endorsement Plugin: escc, Validation Plugin: vscc, Approvals: [Org1MSP: true, Org2MSP: true]

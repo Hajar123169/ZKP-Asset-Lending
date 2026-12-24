@@ -1,0 +1,22 @@
+{
+  "verifiedAt": "2026-12-24T13:39:42.018Z",
+  "successful": true,
+  "expectedStateSource": "Recorded A001 demo executed before the scoped down/up/deploy restart (reports/restart.log).",
+  "checks": [
+    "Immutable administrator retained",
+    "A001 still borrowed by Imane on both peers",
+    "Authorization hashes retained",
+    "Consumed request 1 retained for both borrowers"
+  ],
+  "admin": "Org1MSP::x509::/C=US/ST=California/L=San Francisco/OU=admin/CN=Admin@org1.g10.example.com::/C=US/ST=California/L=San Francisco/O=org1.g10.example.com/CN=ca.org1.g10.example.com",
+  "org1Asset": {
+    "name": "Ordinateur portable",
+    "available": false,
+    "borrower": "Org1MSP::x509::/C=US/ST=California/L=San Francisco/OU=client/CN=User2@org1.g10.example.com::/C=US/ST=California/L=San Francisco/O=org1.g10.example.com/CN=ca.org1.g10.example.com"
+  },
+  "org2Asset": {
+    "name": "Ordinateur portable",
+    "available": false,
+    "borrower": "Org1MSP::x509::/C=US/ST=California/L=San Francisco/OU=client/CN=User2@org1.g10.example.com::/C=US/ST=California/L=San Francisco/O=org1.g10.example.com/CN=ca.org1.g10.example.com"
+  }
+}

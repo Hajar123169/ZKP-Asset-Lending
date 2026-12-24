@@ -1,0 +1,91 @@
+2026-12-24T13:49:03+00:00
+
+Branch and reference commit
+feature/pret-fabric-v1
+060e15ab30da4cee61041ecd51ab10a5607cd4b8
+
+System and runtime
+Linux xion 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 GNU/Linux
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+NAME="Ubuntu"
+VERSION_ID="26.04"
+VERSION="26.04.1 LTS (Resolute Raccoon)"
+VERSION_CODENAME=resolute
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=resolute
+LOGO=ubuntu-logo
+v22.22.1
+9.2.0
+Docker version 29.1.3, build 29.1.3-0ubuntu4.1
+29.1.3
+Docker Compose version 2.40.3+ds1-0ubuntu1
+peer:
+ Version: v2.5.17
+ Commit SHA: 432ca1e
+ Go version: go1.27.5
+ OS/Arch: linux/amd64
+ Chaincode:
+  Base Docker Label: org.hyperledger.fabric
+  Docker Namespace: hyperledger
+
+
+Pinned upstream artifacts
+FABRIC_VERSION=2.5.17
+FABRIC_SHA256=a02488a6c08992f841f0b100c3654fb71f234a9daff67a3bb476fa3b6d59221c
+SAMPLES_COMMIT=5789681b4f4d24e58fa40f19a69f5496892374b6
+SAMPLES_SHA256=476b2038a518c2e8fedf234ada62ef86db5d151549e8a5e858705e811773b600
+IMAGE_PEER=hyperledger/fabric-peer:2.5.17@sha256:f73e872bbc527bd894a228ec98864f34f54078ae82ac235255b84e772a199952
+IMAGE_ORDERER=hyperledger/fabric-orderer:2.5.17@sha256:1d6785e13a50d9a37e75cea57086df741e4f5b7e28d55428ccdaff47ddabd11e
+IMAGE_NODE=node:22.22.1-bookworm-slim@sha256:4f77a690f2f8946ab16fe1e791a3ac0667ae1c3575c3e4d0d4589e9ed5bfaf3d
+
+Running project services
+NAME                       IMAGE                                                                                                       COMMAND                  SERVICE      CREATED          STATUS          PORTS
+g10-fabric-v1-chaincode1   g10-fabric-v1-chaincode:1.0.0                                                                               "docker-entrypoint.s…"   chaincode1   9 minutes ago    Up 9 minutes    9999/tcp
+g10-fabric-v1-chaincode2   g10-fabric-v1-chaincode:1.0.0                                                                               "docker-entrypoint.s…"   chaincode2   9 minutes ago    Up 9 minutes    9999/tcp
+g10-fabric-v1-orderer      hyperledger/fabric-orderer:2.5.17@sha256:1d6785e13a50d9a37e75cea57086df741e4f5b7e28d55428ccdaff47ddabd11e   "orderer start"          orderer      10 minutes ago   Up 10 minutes   127.0.0.1:17050->7050/tcp, 127.0.0.1:17053->7053/tcp
+g10-fabric-v1-peer1        hyperledger/fabric-peer:2.5.17@sha256:f73e872bbc527bd894a228ec98864f34f54078ae82ac235255b84e772a199952      "peer node start"        peer1        10 minutes ago   Up 10 minutes   127.0.0.1:17051->7051/tcp
+g10-fabric-v1-peer2        hyperledger/fabric-peer:2.5.17@sha256:f73e872bbc527bd894a228ec98864f34f54078ae82ac235255b84e772a199952      "peer node start"        peer2        10 minutes ago   Up 10 minutes   127.0.0.1:19051->7051/tcp
+
+Peer ledger heights and committed definition
+[34m2026-12-24 13:49:04.714 UTC 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+Blockchain info: {"height":300,"currentBlockHash":"3ubFCIP+x+EZzlwWR2LTr48jbQbRGr8vGjR62du54Ac=","previousBlockHash":"yHFtd+anhkkUSpdLdxB4w4uBev3GwQCV7UJ3mmHMs1Y="}
+{
+	"sequence": 1,
+	"version": "1.0.0",
+	"endorsement_plugin": "escc",
+	"validation_plugin": "vscc",
+	"validation_parameter": "CiwSDBIKCAISAggAEgIIARoNEgsKB09yZzFNU1AQAxoNEgsKB09yZzJNU1AQAw==",
+	"collections": {},
+	"init_required": true,
+	"approvals": {
+		"Org1MSP": true,
+		"Org2MSP": true
+	}
+}
+[34m2026-12-24 13:49:04.871 UTC 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+Blockchain info: {"height":300,"currentBlockHash":"3ubFCIP+x+EZzlwWR2LTr48jbQbRGr8vGjR62du54Ac=","previousBlockHash":"yHFtd+anhkkUSpdLdxB4w4uBev3GwQCV7UJ3mmHMs1Y="}
+{
+	"sequence": 1,
+	"version": "1.0.0",
+	"endorsement_plugin": "escc",
+	"validation_plugin": "vscc",
+	"validation_parameter": "CiwSDBIKCAISAggAEgIIARoNEgsKB09yZzFNU1AQAxoNEgsKB09yZzJNU1AQAw==",
+	"collections": {},
+	"init_required": true,
+	"approvals": {
+		"Org1MSP": true,
+		"Org2MSP": true
+	}
+}
+
+Ethereum reference source hashes
+15614eb365d7e39c7af79bc6917713bf235a74c2645cd9c6e33cd5ac972c6f5a  /home/imane/ZKP-Asset-Lending/ethereum-v1/contracts/AssetLending.sol
+12435614ee82219dd949f7e16227acbbdad341c4935f126903f1cdef52228e9f  /home/imane/ZKP-Asset-Lending/ethereum-v1/test/AssetLending.js
+f5cae1725d16118df56a16485c8bc80f6d1aaa9271c6fc4f2486316aed824aa0  /home/imane/ZKP-Asset-Lending/ethereum-v1/scripts/demo.js
+
+Existing tracked files remain unchanged
